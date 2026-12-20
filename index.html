@@ -17,7 +17,7 @@
 <meta property="og:image:height" content="630"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:image" content="https://apstempath.com/assets/images/og-hero-constellation.jpg"/>
-<link rel="preload" as="image" type="image/webp" imagesrcset="/assets/images/hero-constellation-800.webp 800w, /assets/images/hero-constellation-1400.webp 1400w" imagesizes="(max-width: 900px) 100vw, 540px" fetchpriority="high"/>
+<link rel="preload" as="image" type="image/webp" imagesrcset="/assets/images/hero-constellation-800.webp 800w, /assets/images/hero-constellation-1400.webp 1400w" imagesizes="100vw" fetchpriority="high"/>
 <style>
     :root {
       --bg-dark: #0f172a;
@@ -193,88 +193,94 @@
       }
     }
 
-    /* Hero Section (2カラム・レスポンシブ構成) */
+    /* Hero Section (フルブリード背景構成) */
     .hero-section {
-      padding: 52px 0 46px;
-      text-align: left;
+      position: relative;
+      overflow: hidden;
+      width: 100%;
+      min-height: 500px;
+      display: flex;
+      align-items: center;
+      padding: 80px 0 72px;
+      text-align: center;
       border-bottom: 1px solid var(--border);
-      background: radial-gradient(ellipse at 74% 38%, rgba(56, 189, 248, 0.1) 0%, transparent 68%);
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+    }
+    .hero-bg img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 45%;
+    }
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      background: linear-gradient(
+        180deg,
+        rgba(8, 14, 30, 0.72) 0%,
+        rgba(8, 14, 30, 0.56) 45%,
+        rgba(8, 14, 30, 0.80) 84%,
+        rgba(15, 23, 42, 0.98) 100%
+      );
     }
     .hero-container {
-      max-width: 1160px;
+      position: relative;
+      z-index: 2;
+      max-width: 980px;
+      width: 100%;
       margin: 0 auto;
       padding: 0 24px;
-      display: grid;
-      grid-template-columns: 1.06fr 1fr;
-      gap: 36px;
-      align-items: center;
     }
     .hero-tag {
       display: inline-block;
-      background: rgba(56, 189, 248, 0.15);
+      background: rgba(15, 23, 42, 0.72);
+      backdrop-filter: blur(6px);
       color: var(--accent-blue);
-      font-size: 0.82rem;
+      font-size: 0.84rem;
       font-weight: 800;
-      padding: 4px 14px;
+      padding: 5px 16px;
       border-radius: 20px;
-      margin-bottom: 14px;
-      border: 1px solid rgba(56, 189, 248, 0.3);
+      margin-bottom: 16px;
+      border: 1px solid rgba(56, 189, 248, 0.42);
     }
-    .hero-title { font-size: 2.15rem; line-height: 1.32; font-weight: 800; margin-bottom: 16px; color: #f8fafc; }
-    .hero-desc { font-size: 1rem; color: var(--text-muted); margin: 0 0 26px; line-height: 1.78; }
-    .hero-cta-group { display: flex; gap: 14px; justify-content: flex-start; flex-wrap: wrap; }
-    .hero-visual-card {
-      margin: 0;
-      background: #0b1220;
-      border: 1px solid rgba(56, 189, 248, 0.3);
-      border-radius: 14px;
-      overflow: hidden;
-      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.55), 0 0 30px rgba(56, 189, 248, 0.08);
+    .hero-title {
+      font-size: clamp(1.65rem, 3.2vw, 2.5rem);
+      line-height: 1.35;
+      font-weight: 800;
+      margin-bottom: 20px;
+      color: #f8fafc;
+      text-shadow: 0 2px 18px rgba(0, 0, 0, 0.78);
     }
-    .hero-visual-card picture,
-    .hero-visual-card img {
-      display: block;
-      width: 100%;
-      height: auto;
-      aspect-ratio: 16 / 9;
-      object-fit: cover;
-    }
-    .hero-constellation-nav {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 6px;
-      padding: 10px 12px;
-      background: rgba(15, 23, 42, 0.96);
-      border-top: 1px solid var(--border);
-    }
-    .hero-constellation-nav a {
-      display: block;
-      text-align: center;
-      padding: 6px 4px;
-      border-radius: 6px;
-      background: rgba(30, 41, 59, 0.65);
-      border: 1px solid rgba(51, 65, 85, 0.8);
+    .hero-desc {
+      font-size: 1.04rem;
       color: #e2e8f0;
-      text-decoration: none;
-      font-size: 0.78rem;
-      font-weight: 700;
-      transition: border-color 0.2s, color 0.2s;
+      max-width: 760px;
+      margin: 0 auto 30px;
+      line-height: 1.8;
+      text-shadow: 0 1px 12px rgba(0, 0, 0, 0.85);
     }
-    .hero-constellation-nav a:hover {
-      border-color: var(--accent-blue);
-      color: var(--accent-blue);
+    .hero-cta-group { display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; }
+    .hero-section .btn-secondary {
+      background: rgba(15, 23, 42, 0.76);
+      backdrop-filter: blur(6px);
+      border-color: rgba(148, 163, 184, 0.45);
     }
-    .hero-constellation-nav .sym {
-      color: var(--accent-yellow);
-      margin-right: 3px;
-      font-family: Georgia, serif;
-    }
-    @media (max-width: 900px) {
-      .hero-section { padding: 36px 0 34px; text-align: center; }
-      .hero-container { grid-template-columns: 1fr; gap: 26px; }
-      .hero-title { font-size: 1.7rem; }
-      .hero-cta-group { justify-content: center; }
-      .hero-constellation-nav { grid-template-columns: repeat(2, 1fr); }
+    @media (max-width: 768px) {
+      .hero-section {
+        min-height: 430px;
+        padding: 56px 0 48px;
+      }
+      .hero-desc { font-size: 0.95rem; }
     }
     .btn-primary {
       background: var(--accent-blue);
@@ -669,10 +675,14 @@
 </nav>
 </div>
 </header>
-<!-- Hero Section -->
+<!-- Hero Section (フルブリード背景構成) -->
 <section class="hero-section">
+<picture class="hero-bg" aria-hidden="true">
+<source type="image/webp" srcset="/assets/images/hero-constellation-800.webp 800w, /assets/images/hero-constellation-1400.webp 1400w" sizes="100vw"/>
+<img src="/assets/images/hero-constellation-1200.jpg" width="1400" height="788" loading="eager" decoding="async" fetchpriority="high" alt="夜空に輝く4つの数理記号の星座と世界のトップ大学を望む中高生のメインビジュアル"/>
+</picture>
+<div class="hero-scrim" aria-hidden="true"></div>
 <div class="hero-container">
-<div class="hero-copy">
 <span class="hero-tag">MIT, Stanford &amp; Ivy Plus Candidate Program</span>
 <h1 class="hero-title">G7〜G10から始める、AP理数4科目<br/><span style="color:var(--accent-blue);">「Score 5」</span>達成ロードマップ</h1>
 <p class="hero-desc">
@@ -683,19 +693,6 @@
 <a class="btn-primary" href="/ap-simulator/">10秒 ロードマップ診断を試す ➔</a>
 <a class="btn-secondary" href="/g7-roadmap/">全学年別ロードマップを見る</a>
 </div>
-</div>
-<figure class="hero-visual-card">
-<picture>
-<source type="image/webp" srcset="/assets/images/hero-constellation-800.webp 800w, /assets/images/hero-constellation-1400.webp 1400w" sizes="(max-width: 900px) 100vw, 540px"/>
-<img src="/assets/images/hero-constellation-1200.jpg" width="1400" height="788" loading="eager" decoding="async" fetchpriority="high" alt="AP理数4科目を象徴する4つの数理記号（λ：CS A、σ：Statistics、∫：Calculus BC、Ψ：Physics C）の星座と世界のトップ大学を望む中高生のメインビジュアル"/>
-</picture>
-<figcaption class="hero-constellation-nav" aria-label="AP理数4科目ショートカット">
-<a href="/ap-computer-science-a/"><span class="sym">λ</span>CS A</a>
-<a href="/ap-statistics/"><span class="sym">σ</span>Stats</a>
-<a href="/ap-calculus-bc/"><span class="sym">∫</span>Calc BC</a>
-<a href="/ap-physics-c/"><span class="sym">Ψ</span>Physics C</a>
-</figcaption>
-</figure>
 </div>
 </section>
 <div class="container">
