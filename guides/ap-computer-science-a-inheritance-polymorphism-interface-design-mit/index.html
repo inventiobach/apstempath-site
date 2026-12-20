@@ -315,6 +315,40 @@
     }
   }
   </script>
+<!-- EN_HUB_FAQ_LD_START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is Inheritance still tested on the 2025-26 revised AP Computer Science A exam?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Under the 2025-26 College Board CED revision, formal Inheritance (legacy Unit 9) was removed from the AP CS A exam scope to deepen focus on data collections. However, object-oriented design, encapsulation, and polymorphism remain core foundations for university CS courses like MIT 6.1010 and CMU 15-122."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between compile-time type and runtime type in Java polymorphism?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The compiler checks method availability using the variable's declared (compile-time) type, while the JVM dispatches overridden instance methods at runtime based on the actual object type instantiated on the heap."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why must super(...) appear as the first line in a subclass constructor?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Java requires the superclass state to be initialized before subclass fields can safely execute. If no explicit super(...) call is written, the compiler automatically inserts a no-argument super() call, which fails to compile if the parent class defines only parameterized constructors."
+      }
+    }
+  ]
+}
+</script>
+<!-- EN_HUB_FAQ_LD_END -->
 </head>
 <body>
 
@@ -782,6 +816,15 @@ public class SystemRunner {
    - Zero compilation errors, clean signatures, correct primitive type usages (double, int).
 </code></pre>
     </div>
+
+    <!-- EN_HUB_FAQ_HTML_START -->
+<section style="margin: 36px 0 28px; padding-top: 28px; border-top: 1px solid #334155;">
+  <h2 style="font-size: 1.35rem; color: #f8fafc; margin-bottom: 16px; border-left: 4px solid #38bdf8; padding-left: 12px;">Frequently Asked Questions (AP Scoring Rubric &amp; Strategy)</h2>
+<div style="background: rgba(15, 23, 42, 0.75); border: 1px solid #334155; border-radius: 8px; padding: 18px 20px; margin-bottom: 14px;"><div style="font-weight: 700; color: #38bdf8; margin-bottom: 6px; font-size: 0.98rem;">Q. Is Inheritance still tested on the 2025-26 revised AP Computer Science A exam?</div><p style="margin: 0; color: #cbd5e1; font-size: 0.92rem; line-height: 1.68;">Under the 2025-26 College Board CED revision, formal Inheritance (legacy Unit 9) was removed from the AP CS A exam scope to deepen focus on data collections. However, object-oriented design, encapsulation, and polymorphism remain core foundations for university CS courses like MIT 6.1010 and CMU 15-122.</p></div>
+<div style="background: rgba(15, 23, 42, 0.75); border: 1px solid #334155; border-radius: 8px; padding: 18px 20px; margin-bottom: 14px;"><div style="font-weight: 700; color: #38bdf8; margin-bottom: 6px; font-size: 0.98rem;">Q. What is the difference between compile-time type and runtime type in Java polymorphism?</div><p style="margin: 0; color: #cbd5e1; font-size: 0.92rem; line-height: 1.68;">The compiler checks method availability using the variable's declared (compile-time) type, while the JVM dispatches overridden instance methods at runtime based on the actual object type instantiated on the heap.</p></div>
+<div style="background: rgba(15, 23, 42, 0.75); border: 1px solid #334155; border-radius: 8px; padding: 18px 20px; margin-bottom: 14px;"><div style="font-weight: 700; color: #38bdf8; margin-bottom: 6px; font-size: 0.98rem;">Q. Why must super(...) appear as the first line in a subclass constructor?</div><p style="margin: 0; color: #cbd5e1; font-size: 0.92rem; line-height: 1.68;">Java requires the superclass state to be initialized before subclass fields can safely execute. If no explicit super(...) call is written, the compiler automatically inserts a no-argument super() call, which fails to compile if the parent class defines only parameterized constructors.</p></div>
+</section>
+<!-- EN_HUB_FAQ_HTML_END -->
 
     <!-- CTAエリア -->
     <section class="cta-card">

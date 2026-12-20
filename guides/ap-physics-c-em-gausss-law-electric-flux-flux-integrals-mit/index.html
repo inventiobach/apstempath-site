@@ -315,6 +315,40 @@
     }
   }
   </script>
+<!-- EN_HUB_FAQ_LD_START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What symmetry conditions are required to pull E outside the surface integral in Gauss's Law?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Gauss's Law holds for any closed surface, but it solves for E algebraically only under spherical, cylindrical (infinite line/cylinder), or planar symmetry where E has constant magnitude and is parallel or perpendicular to dA on every face of the Gaussian surface."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do conductors in electrostatic equilibrium behave inside a Gaussian surface?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Inside the conducting material itself, the net electric field is strictly zero, which forces any excess charge to reside entirely on the surfaces and causes induced charges on inner cavity walls to cancel enclosed point charges."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What causes point loss when computing Q_enc for a non-uniformly charged sphere?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Failing to integrate rho(r) over the spherical shell volume element dV = 4*pi*r^2 dr, or using the Gaussian radius r instead of the sphere's outer radius R when evaluating E outside the sphere (r > R)."
+      }
+    }
+  ]
+}
+</script>
+<!-- EN_HUB_FAQ_LD_END -->
 </head>
 <body>
 
@@ -769,6 +803,15 @@ if __name__ == &quot;__main__&quot;:
 <li><strong>+1 Point:</strong> Correct final sum $\frac{7 \rho_0 R^2}{24 \varepsilon_0}$.</li>
 </ul>
     </div>
+
+    <!-- EN_HUB_FAQ_HTML_START -->
+<section style="margin: 36px 0 28px; padding-top: 28px; border-top: 1px solid #334155;">
+  <h2 style="font-size: 1.35rem; color: #f8fafc; margin-bottom: 16px; border-left: 4px solid #38bdf8; padding-left: 12px;">Frequently Asked Questions (AP Scoring Rubric &amp; Strategy)</h2>
+<div style="background: rgba(15, 23, 42, 0.75); border: 1px solid #334155; border-radius: 8px; padding: 18px 20px; margin-bottom: 14px;"><div style="font-weight: 700; color: #38bdf8; margin-bottom: 6px; font-size: 0.98rem;">Q. What symmetry conditions are required to pull E outside the surface integral in Gauss's Law?</div><p style="margin: 0; color: #cbd5e1; font-size: 0.92rem; line-height: 1.68;">Gauss's Law holds for any closed surface, but it solves for E algebraically only under spherical, cylindrical (infinite line/cylinder), or planar symmetry where E has constant magnitude and is parallel or perpendicular to dA on every face of the Gaussian surface.</p></div>
+<div style="background: rgba(15, 23, 42, 0.75); border: 1px solid #334155; border-radius: 8px; padding: 18px 20px; margin-bottom: 14px;"><div style="font-weight: 700; color: #38bdf8; margin-bottom: 6px; font-size: 0.98rem;">Q. How do conductors in electrostatic equilibrium behave inside a Gaussian surface?</div><p style="margin: 0; color: #cbd5e1; font-size: 0.92rem; line-height: 1.68;">Inside the conducting material itself, the net electric field is strictly zero, which forces any excess charge to reside entirely on the surfaces and causes induced charges on inner cavity walls to cancel enclosed point charges.</p></div>
+<div style="background: rgba(15, 23, 42, 0.75); border: 1px solid #334155; border-radius: 8px; padding: 18px 20px; margin-bottom: 14px;"><div style="font-weight: 700; color: #38bdf8; margin-bottom: 6px; font-size: 0.98rem;">Q. What causes point loss when computing Q_enc for a non-uniformly charged sphere?</div><p style="margin: 0; color: #cbd5e1; font-size: 0.92rem; line-height: 1.68;">Failing to integrate rho(r) over the spherical shell volume element dV = 4*pi*r^2 dr, or using the Gaussian radius r instead of the sphere's outer radius R when evaluating E outside the sphere (r > R).</p></div>
+</section>
+<!-- EN_HUB_FAQ_HTML_END -->
 
     <!-- CTAエリア -->
     <section class="cta-card">

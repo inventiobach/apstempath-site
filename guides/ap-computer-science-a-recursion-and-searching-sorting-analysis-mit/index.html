@@ -315,6 +315,40 @@
     }
   }
   </script>
+<!-- EN_HUB_FAQ_LD_START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do you trace recursive methods accurately without a computer on AP CS A MCQ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Draw an explicit call stack showing each activation frame's parameter values, return points, and pending operations after the recursive call. Never try to hold more than three nested calls in working memory."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What precondition is strictly required before running Binary Search?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The array or ArrayList must already be sorted in ascending (or known monotonic) order. In worst-case analysis, Binary Search performs at most floor(log2(n)) + 1 comparisons, compared to n comparisons for Linear Search."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do Selection Sort, Insertion Sort, and Merge Sort differ in worst-case complexity?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Selection Sort and Insertion Sort run in O(n^2) worst-case comparisons (with Insertion Sort running in O(n) on nearly sorted data), whereas Merge Sort recursively splits and merges subarrays in guaranteed O(n log n) time."
+      }
+    }
+  ]
+}
+</script>
+<!-- EN_HUB_FAQ_LD_END -->
 </head>
 <body>
 
@@ -743,6 +777,15 @@ T(n) &amp;= n \cdot T(1) + (\log_2 n) \cdot cn \
 <li><strong>+1 Point</strong>: Accurate space complexity identification: Call Stack Depth is $\mathcal{O}(\log n)$, Auxiliary Memory is $\mathcal{O}(1)$ (excluding system call stack), yielding total space $\mathcal{O}(\log n)$.</li>
 </ul>
     </div>
+
+    <!-- EN_HUB_FAQ_HTML_START -->
+<section style="margin: 36px 0 28px; padding-top: 28px; border-top: 1px solid #334155;">
+  <h2 style="font-size: 1.35rem; color: #f8fafc; margin-bottom: 16px; border-left: 4px solid #38bdf8; padding-left: 12px;">Frequently Asked Questions (AP Scoring Rubric &amp; Strategy)</h2>
+<div style="background: rgba(15, 23, 42, 0.75); border: 1px solid #334155; border-radius: 8px; padding: 18px 20px; margin-bottom: 14px;"><div style="font-weight: 700; color: #38bdf8; margin-bottom: 6px; font-size: 0.98rem;">Q. How do you trace recursive methods accurately without a computer on AP CS A MCQ?</div><p style="margin: 0; color: #cbd5e1; font-size: 0.92rem; line-height: 1.68;">Draw an explicit call stack showing each activation frame's parameter values, return points, and pending operations after the recursive call. Never try to hold more than three nested calls in working memory.</p></div>
+<div style="background: rgba(15, 23, 42, 0.75); border: 1px solid #334155; border-radius: 8px; padding: 18px 20px; margin-bottom: 14px;"><div style="font-weight: 700; color: #38bdf8; margin-bottom: 6px; font-size: 0.98rem;">Q. What precondition is strictly required before running Binary Search?</div><p style="margin: 0; color: #cbd5e1; font-size: 0.92rem; line-height: 1.68;">The array or ArrayList must already be sorted in ascending (or known monotonic) order. In worst-case analysis, Binary Search performs at most floor(log2(n)) + 1 comparisons, compared to n comparisons for Linear Search.</p></div>
+<div style="background: rgba(15, 23, 42, 0.75); border: 1px solid #334155; border-radius: 8px; padding: 18px 20px; margin-bottom: 14px;"><div style="font-weight: 700; color: #38bdf8; margin-bottom: 6px; font-size: 0.98rem;">Q. How do Selection Sort, Insertion Sort, and Merge Sort differ in worst-case complexity?</div><p style="margin: 0; color: #cbd5e1; font-size: 0.92rem; line-height: 1.68;">Selection Sort and Insertion Sort run in O(n^2) worst-case comparisons (with Insertion Sort running in O(n) on nearly sorted data), whereas Merge Sort recursively splits and merges subarrays in guaranteed O(n log n) time.</p></div>
+</section>
+<!-- EN_HUB_FAQ_HTML_END -->
 
     <!-- CTAエリア -->
     <section class="cta-card">

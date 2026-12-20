@@ -315,6 +315,40 @@
     }
   }
   </script>
+<!-- EN_HUB_FAQ_LD_START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why does removing elements from an ArrayList inside a forward for-loop cause bugs on AP CS A FRQs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "When list.remove(i) executes, all subsequent elements shift left by one index. If the loop still increments i++, the element that shifted into index i is skipped. Iterating backward from list.size() - 1 down to 0 or decrementing i after removal prevents skipped elements."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you modify or remove ArrayList elements inside an enhanced for-each loop in Java?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Modifying the structural size of an ArrayList during an enhanced for-each traversal throws a ConcurrentModificationException, and reassigning the loop variable does not replace the reference stored inside the list."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the safest way to avoid IndexOutOfBoundsException on 2D Array FRQs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Always distinguish grid.length (number of rows) from grid[0].length (number of columns), and guard neighbor accesses (r-1, r+1, c-1, c+1) with explicit boundary checks before indexing into the array."
+      }
+    }
+  ]
+}
+</script>
+<!-- EN_HUB_FAQ_LD_END -->
 </head>
 <body>
 
@@ -775,6 +809,15 @@ public class MatrixFilter {
     - Returns exact requested nested object structure without null elements.
 </code></pre>
     </div>
+
+    <!-- EN_HUB_FAQ_HTML_START -->
+<section style="margin: 36px 0 28px; padding-top: 28px; border-top: 1px solid #334155;">
+  <h2 style="font-size: 1.35rem; color: #f8fafc; margin-bottom: 16px; border-left: 4px solid #38bdf8; padding-left: 12px;">Frequently Asked Questions (AP Scoring Rubric &amp; Strategy)</h2>
+<div style="background: rgba(15, 23, 42, 0.75); border: 1px solid #334155; border-radius: 8px; padding: 18px 20px; margin-bottom: 14px;"><div style="font-weight: 700; color: #38bdf8; margin-bottom: 6px; font-size: 0.98rem;">Q. Why does removing elements from an ArrayList inside a forward for-loop cause bugs on AP CS A FRQs?</div><p style="margin: 0; color: #cbd5e1; font-size: 0.92rem; line-height: 1.68;">When list.remove(i) executes, all subsequent elements shift left by one index. If the loop still increments i++, the element that shifted into index i is skipped. Iterating backward from list.size() - 1 down to 0 or decrementing i after removal prevents skipped elements.</p></div>
+<div style="background: rgba(15, 23, 42, 0.75); border: 1px solid #334155; border-radius: 8px; padding: 18px 20px; margin-bottom: 14px;"><div style="font-weight: 700; color: #38bdf8; margin-bottom: 6px; font-size: 0.98rem;">Q. Can you modify or remove ArrayList elements inside an enhanced for-each loop in Java?</div><p style="margin: 0; color: #cbd5e1; font-size: 0.92rem; line-height: 1.68;">No. Modifying the structural size of an ArrayList during an enhanced for-each traversal throws a ConcurrentModificationException, and reassigning the loop variable does not replace the reference stored inside the list.</p></div>
+<div style="background: rgba(15, 23, 42, 0.75); border: 1px solid #334155; border-radius: 8px; padding: 18px 20px; margin-bottom: 14px;"><div style="font-weight: 700; color: #38bdf8; margin-bottom: 6px; font-size: 0.98rem;">Q. What is the safest way to avoid IndexOutOfBoundsException on 2D Array FRQs?</div><p style="margin: 0; color: #cbd5e1; font-size: 0.92rem; line-height: 1.68;">Always distinguish grid.length (number of rows) from grid[0].length (number of columns), and guard neighbor accesses (r-1, r+1, c-1, c+1) with explicit boundary checks before indexing into the array.</p></div>
+</section>
+<!-- EN_HUB_FAQ_HTML_END -->
 
     <!-- CTAエリア -->
     <section class="cta-card">
