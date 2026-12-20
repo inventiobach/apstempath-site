@@ -7,6 +7,17 @@
 <title>AP STEM PATH | AP微積分・CS・統計・物理のScore 5専門指導</title>
 <meta content="G7（中1）からの計画的ロードマップ。AP微積分（Calculus BC）・CS A・統計・物理Cの理数4科目におけるScore 5獲得と再受験リカバリー指導。米国トップ大学出願と大学単位認定による学費削減を両立します。" name="description"/>
 <link href="https://apstempath.com/" rel="canonical"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="AP STEM PATH"/>
+<meta property="og:title" content="AP STEM PATH | AP微積分・CS・統計・物理のScore 5専門指導"/>
+<meta property="og:description" content="G7（中1）からの計画的ロードマップ。AP微積分（Calculus BC）・CS A・統計・物理Cの理数4科目におけるScore 5獲得と再受験リカバリー指導。"/>
+<meta property="og:url" content="https://apstempath.com/"/>
+<meta property="og:image" content="https://apstempath.com/assets/images/og-hero-constellation.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:image" content="https://apstempath.com/assets/images/og-hero-constellation.jpg"/>
+<link rel="preload" as="image" type="image/webp" imagesrcset="/assets/images/hero-constellation-800.webp 800w, /assets/images/hero-constellation-1400.webp 1400w" imagesizes="(max-width: 900px) 100vw, 540px" fetchpriority="high"/>
 <style>
     :root {
       --bg-dark: #0f172a;
@@ -182,28 +193,89 @@
       }
     }
 
-    /* Hero Section */
+    /* Hero Section (2カラム・レスポンシブ構成) */
     .hero-section {
-      padding: 60px 0 50px;
-      text-align: center;
+      padding: 52px 0 46px;
+      text-align: left;
       border-bottom: 1px solid var(--border);
-      background: radial-gradient(circle at top, rgba(56, 189, 248, 0.08) 0%, transparent 70%);
+      background: radial-gradient(ellipse at 74% 38%, rgba(56, 189, 248, 0.1) 0%, transparent 68%);
+    }
+    .hero-container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: grid;
+      grid-template-columns: 1.06fr 1fr;
+      gap: 36px;
+      align-items: center;
     }
     .hero-tag {
       display: inline-block;
       background: rgba(56, 189, 248, 0.15);
       color: var(--accent-blue);
-      font-size: 0.85rem;
+      font-size: 0.82rem;
       font-weight: 800;
-      padding: 4px 16px;
+      padding: 4px 14px;
       border-radius: 20px;
-      margin-bottom: 15px;
+      margin-bottom: 14px;
       border: 1px solid rgba(56, 189, 248, 0.3);
     }
-    .hero-title { font-size: 2.3rem; line-height: 1.3; font-weight: 800; margin-bottom: 20px; color: #f8fafc; }
-    .hero-desc { font-size: 1.05rem; color: var(--text-muted); max-width: 720px; margin: 0 auto 30px; line-height: 1.7; }
-
-    .hero-cta-group { display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; }
+    .hero-title { font-size: 2.15rem; line-height: 1.32; font-weight: 800; margin-bottom: 16px; color: #f8fafc; }
+    .hero-desc { font-size: 1rem; color: var(--text-muted); margin: 0 0 26px; line-height: 1.78; }
+    .hero-cta-group { display: flex; gap: 14px; justify-content: flex-start; flex-wrap: wrap; }
+    .hero-visual-card {
+      margin: 0;
+      background: #0b1220;
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.55), 0 0 30px rgba(56, 189, 248, 0.08);
+    }
+    .hero-visual-card picture,
+    .hero-visual-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+    .hero-constellation-nav {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+      padding: 10px 12px;
+      background: rgba(15, 23, 42, 0.96);
+      border-top: 1px solid var(--border);
+    }
+    .hero-constellation-nav a {
+      display: block;
+      text-align: center;
+      padding: 6px 4px;
+      border-radius: 6px;
+      background: rgba(30, 41, 59, 0.65);
+      border: 1px solid rgba(51, 65, 85, 0.8);
+      color: #e2e8f0;
+      text-decoration: none;
+      font-size: 0.78rem;
+      font-weight: 700;
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .hero-constellation-nav a:hover {
+      border-color: var(--accent-blue);
+      color: var(--accent-blue);
+    }
+    .hero-constellation-nav .sym {
+      color: var(--accent-yellow);
+      margin-right: 3px;
+      font-family: Georgia, serif;
+    }
+    @media (max-width: 900px) {
+      .hero-section { padding: 36px 0 34px; text-align: center; }
+      .hero-container { grid-template-columns: 1fr; gap: 26px; }
+      .hero-title { font-size: 1.7rem; }
+      .hero-cta-group { justify-content: center; }
+      .hero-constellation-nav { grid-template-columns: repeat(2, 1fr); }
+    }
     .btn-primary {
       background: var(--accent-blue);
       color: #0f172a;
@@ -599,7 +671,8 @@
 </header>
 <!-- Hero Section -->
 <section class="hero-section">
-<div class="container">
+<div class="hero-container">
+<div class="hero-copy">
 <span class="hero-tag">MIT, Stanford &amp; Ivy Plus Candidate Program</span>
 <h1 class="hero-title">G7〜G10から始める、AP理数4科目<br/><span style="color:var(--accent-blue);">「Score 5」</span>達成ロードマップ</h1>
 <p class="hero-desc">
@@ -610,6 +683,19 @@
 <a class="btn-primary" href="/ap-simulator/">10秒 ロードマップ診断を試す ➔</a>
 <a class="btn-secondary" href="/g7-roadmap/">全学年別ロードマップを見る</a>
 </div>
+</div>
+<figure class="hero-visual-card">
+<picture>
+<source type="image/webp" srcset="/assets/images/hero-constellation-800.webp 800w, /assets/images/hero-constellation-1400.webp 1400w" sizes="(max-width: 900px) 100vw, 540px"/>
+<img src="/assets/images/hero-constellation-1200.jpg" width="1400" height="788" loading="eager" decoding="async" fetchpriority="high" alt="AP理数4科目を象徴する4つの数理記号（λ：CS A、σ：Statistics、∫：Calculus BC、Ψ：Physics C）の星座と世界のトップ大学を望む中高生のメインビジュアル"/>
+</picture>
+<figcaption class="hero-constellation-nav" aria-label="AP理数4科目ショートカット">
+<a href="/ap-computer-science-a/"><span class="sym">λ</span>CS A</a>
+<a href="/ap-statistics/"><span class="sym">σ</span>Stats</a>
+<a href="/ap-calculus-bc/"><span class="sym">∫</span>Calc BC</a>
+<a href="/ap-physics-c/"><span class="sym">Ψ</span>Physics C</a>
+</figcaption>
+</figure>
 </div>
 </section>
 <div class="container">

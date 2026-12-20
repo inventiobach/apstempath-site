@@ -143,6 +143,16 @@ def render_guide_detail_html(guide):
   <title>{title} | AP STEM PATH</title>
   <meta name="description" content="{summary}">
   <link rel="canonical" href="{canonical_url}">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AP STEM PATH">
+  <meta property="og:title" content="{title} | AP STEM PATH">
+  <meta property="og:description" content="{summary}">
+  <meta property="og:url" content="{canonical_url}">
+  <meta property="og:image" content="{SITE_URL}/assets/images/og-hero-constellation.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="{SITE_URL}/assets/images/og-hero-constellation.jpg">
 
   <!-- KaTeX -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
@@ -847,6 +857,14 @@ def update_guides_index(jp_guides):
     <title>専門コラム・AP理数戦略ガイド一覧 | AP STEM PATH</title>
     <meta name="description" content="MIT・Stanford・CMU・UC Berkeley・Georgia Tech等の米国トップ理系大学進学と、AP理数4科目（Calculus BC, CS A, Statistics, Physics C）Score 5対策・単位免除・8大給付型奨学金の資金設計を解説する保護者・中高生向け専門コラム。">
     <link rel="canonical" href="https://apstempath.com/guides/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="AP STEM PATH">
+    <meta property="og:title" content="専門コラム・AP理数戦略ガイド一覧 | AP STEM PATH">
+    <meta property="og:image" content="https://apstempath.com/assets/images/og-hero-constellation.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://apstempath.com/assets/images/og-hero-constellation.jpg">
     <style>
         :root {{
             --bg-dark: #0f172a;
