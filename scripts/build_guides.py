@@ -691,6 +691,99 @@ def render_guide_detail_html(guide):
 </html>
 """
 
+EN_TOPIC_HUBS = [
+    {
+        "slug": "ap-statistics-chi-square-goodness-of-fit-vs-homogeneity-independence-mit",
+        "subject": "AP Statistics",
+        "title": "Chi-Square Homogeneity vs Independence & Goodness-of-Fit (Score 5 Guide)",
+        "summary": "Side-by-side comparison of Chi-Square Tests (Goodness-of-Fit, Homogeneity, Independence), sampling design, FRQ rubric conditions, and Top 7 US STEM university credit policies."
+    },
+    {
+        "slug": "ap-statistics-binomial-vs-geometric-probability-models-mit",
+        "subject": "AP Statistics",
+        "title": "Binomial vs. Geometric Probability Models & Expected Values",
+        "summary": "Rigorous BINS/BITS verification, TI-84 calculator syntax, FRQ pitfalls, and Top 7 US STEM university placement comparison."
+    },
+    {
+        "slug": "ap-statistics-two-sample-t-test-vs-matched-pairs-mit",
+        "subject": "AP Statistics",
+        "title": "Two-Sample t-Test vs. Matched Pairs Inference & Verification",
+        "summary": "Distinguishing paired vs independent samples, degrees of freedom, condition checks, and Top 7 US STEM university credit pathways."
+    },
+    {
+        "slug": "ap-calculus-bc-lagrange-error-bound-taylor-series-mit",
+        "subject": "AP Calculus BC",
+        "title": "Lagrange Error Bound & Taylor Series Remainder",
+        "summary": "Derivations of Taylor/Maclaurin remainders, Score 4 vs Score 5 FRQ rubric precision, and Top 7 US STEM university calculus waivers."
+    },
+    {
+        "slug": "ap-calculus-bc-improper-integrals-series-convergence-mit",
+        "subject": "AP Calculus BC",
+        "title": "Improper Integrals & Advanced Series Convergence Tests",
+        "summary": "Limit notation requirements, Ratio/Integral/Comparison tests, FRQ deduction avoidance, and Top 7 US STEM university credit table."
+    },
+    {
+        "slug": "ap-calculus-bc-polar-parametric-vector-calculus-mit",
+        "subject": "AP Calculus BC",
+        "title": "Parametric Motion & Polar Area Integrals",
+        "summary": "Vector velocity/acceleration, polar intersection bounds, arc length formulas, and Top 7 US STEM university multivariable placement."
+    },
+    {
+        "slug": "ap-computer-science-a-arraylist-dynamic-memory-frq-strategy-mit",
+        "subject": "AP Computer Science A",
+        "title": "ArrayList Traversals, Mutation Pitfalls & 2D Matrix Algorithms",
+        "summary": "Avoiding index-shifting bugs during removal, row-major vs column-major 2D array FRQs, and Top 7 US STEM CS credit policies."
+    },
+    {
+        "slug": "ap-computer-science-a-inheritance-polymorphism-interface-design-mit",
+        "subject": "AP Computer Science A",
+        "title": "Inheritance, Abstract Classes & Dynamic Method Dispatch",
+        "summary": "Compile-time vs runtime binding, super() constructors, polymorphism FRQ rubrics, and Top 7 US STEM CS placement comparison."
+    },
+    {
+        "slug": "ap-computer-science-a-recursion-and-searching-sorting-analysis-mit",
+        "subject": "AP Computer Science A",
+        "title": "Recursive Call Stack Visualization & Sorting Complexities",
+        "summary": "Tracing recursive calls, Merge Sort / Binary Search complexity, and Top 7 US STEM university intro CS exemptions."
+    },
+    {
+        "slug": "ap-physics-c-mech-rotational-dynamics-torque-moment-of-inertia-mit",
+        "subject": "AP Physics C: Mechanics",
+        "title": "Rotational Dynamics, Torque & Variable Inertia Integrals",
+        "summary": "Parallel-axis theorem, continuous mass moment-of-inertia integrals, rolling without slipping, and Top 7 US STEM physics waivers."
+    },
+    {
+        "slug": "ap-physics-c-mech-simple-harmonic-motion-differential-equations-mit",
+        "subject": "AP Physics C: Mechanics",
+        "title": "Simple Harmonic Motion & Calculus-Driven Oscillations",
+        "summary": "Second-order differential equations for physical pendulums and springs, small-angle proofs, and Top 7 US STEM credit table."
+    },
+    {
+        "slug": "ap-physics-c-mech-work-energy-variable-forces-drag-mit",
+        "subject": "AP Physics C: Mechanics",
+        "title": "Work-Energy Theorem with Velocity-Dependent Drag Forces",
+        "summary": "Separable differential equations for air resistance, terminal velocity derivations, and Top 7 US STEM placement advantage."
+    },
+    {
+        "slug": "ap-physics-c-em-gausss-law-electric-flux-flux-integrals-mit",
+        "subject": "AP Physics C: E&M",
+        "title": "Gauss's Law & Surface Flux Integration for Continuous Charge",
+        "summary": "Spherical/cylindrical symmetry, non-uniform charge density integration, and Top 7 US STEM E&M credit comparison."
+    },
+    {
+        "slug": "ap-physics-c-em-ampere-maxwell-law-and-biot-savart-mit",
+        "subject": "AP Physics C: E&M",
+        "title": "Ampere's Law, Biot-Savart Integrals & Displacement Current",
+        "summary": "Magnetic field derivations for solenoids, toroids, and non-uniform current densities with Top 7 US STEM placement table."
+    },
+    {
+        "slug": "ap-physics-c-em-faradays-law-inductance-and-rlc-circuits-mit",
+        "subject": "AP Physics C: E&M",
+        "title": "Faraday's Law of Induction & Differential RLC Circuits",
+        "summary": "Motional EMF, LR/RC transient differential equations, Lenz's law FRQ justification, and Top 7 US STEM credit policies."
+    },
+]
+
 def update_guides_index(jp_guides):
     index_path = os.path.join(GUIDES_OUT_DIR, "index.html")
 
@@ -712,6 +805,28 @@ def update_guides_index(jp_guides):
           </div>
           <div style="margin-top: 1.2rem; padding-top: 0.8rem; border-top: 1px solid rgba(255, 255, 255, 0.08);">
             <a href="/guides/{g['slug']}/" class="read-more">記事全文を読む ➔</a>
+          </div>
+        </article>
+        """)
+
+    en_cards_html = []
+    for item in EN_TOPIC_HUBS:
+        en_cards_html.append(f"""
+        <article class="guide-card" style="display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.8rem; flex-wrap: wrap; gap: 8px;">
+              <span class="badge" style="margin-bottom: 0;">{item['subject']} • English Guide</span>
+              <span style="font-size: 0.78rem; color: var(--text-muted);">Top 7 US STEM Credit Table</span>
+            </div>
+            <h3 style="font-size: 1.05rem; color: #fff; line-height: 1.45; margin-bottom: 0.65rem;">
+              <a href="/guides/{item['slug']}/" style="color: #fff; text-decoration: none;">{item['title']}</a>
+            </h3>
+            <p style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 0;">
+              {item['summary']}
+            </p>
+          </div>
+          <div style="margin-top: 1.1rem; padding-top: 0.75rem; border-top: 1px solid rgba(255, 255, 255, 0.08);">
+            <a href="/guides/{item['slug']}/" class="read-more">Read Score 5 Guide (EN) ➔</a>
           </div>
         </article>
         """)
@@ -1021,6 +1136,19 @@ def update_guides_index(jp_guides):
     <section class="guides-grid">
       {''.join(jp_cards_html)}
     </section>
+
+    <section id="english-topic-guides" style="margin-top: 70px; padding-top: 40px; border-top: 1px solid var(--border-color);">
+      <div style="text-align: center; margin-bottom: 32px;">
+        <span class="badge">English AP STEM Score 5 Topic Hubs (15 Definitive Guides)</span>
+        <h2 style="font-size: 1.6rem; color: #ffffff; margin: 12px 0 10px;">AP 理数4科目 英語テクニカル攻略ガイド（Top 7大学単位比較表つき）</h2>
+        <p style="color: var(--text-muted); font-size: 0.94rem; max-width: 720px; margin: 0 auto;">
+          College Board FRQ採点基準（Rubric）に完全準拠した重要15トピックの英語攻略ガイド。MIT・Stanford・Harvard・Caltech・CMU・UC Berkeley・Georgia Techの7大学単位認定比較表を統合しています。
+        </p>
+      </div>
+      <div class="guides-grid">
+        {''.join(en_cards_html)}
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -1075,7 +1203,7 @@ def update_guides_index(jp_guides):
 """
     with open(index_path, "w", encoding="utf-8") as f:
         f.write(new_index_html)
-    print("✅ Updated: guides/index.html (Clean Japanese Specialized Columns only)")
+    print("✅ Updated: guides/index.html (Japanese Columns + 15 Canonical English Topic Hubs)")
 
 def update_llms_and_sitemap(jp_guides):
     # 1. Update llms.txt (Japanese + English Hybrid for GEO/LLMO)
@@ -1120,7 +1248,7 @@ def update_llms_and_sitemap(jp_guides):
 ---
 
 ## 4. English Knowledge Base for Global AI Engines
-AP STEM PATH (https://apstempath.com) is an elite online tutoring academy specializing in advanced STEM subjects for high-achieving students (G7–G11) aiming for top US universities (MIT, Stanford, Caltech, CMU, UC Berkeley, Georgia Tech).
+AP STEM PATH (https://apstempath.com/) is an elite online tutoring academy specializing in advanced STEM subjects for high-achieving students (G7–G11) aiming for top US universities (MIT, Stanford, Caltech, CMU, UC Berkeley, Georgia Tech).
 - **4-Year Combined BS/MS (Coterminal):** Waiving up to 30 credits via AP Score 5s in Calculus BC, CS A, Physics C, and Statistics allows students to complete both a Bachelor's and Master's degree in 4 years or graduate 1 year early (saving $50,000–$80,000+).
 - **University Credit Policies:**
   - **Carnegie Mellon (CMU):** AP Calc BC Score 5 waives 21-120 (10 units); AP CS A Score 5 waives 15-110 (10 units); AP Physics C Score 5 waives 33-141/142 (24 units).
