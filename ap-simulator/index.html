@@ -266,6 +266,20 @@
     }
     .cta-btn:hover { background: #7dd3fc; }
 
+    /* Guide & FAQ sections */
+    .guide-section { padding: 40px 0; border-bottom: 1px solid var(--border); }
+    .guide-section h2 { font-size: 1.4rem; color: var(--text-main); margin-bottom: 18px; border-left: 4px solid var(--accent-blue); padding-left: 12px; }
+    .guide-section p { color: #cbd5e1; font-size: 0.96rem; margin-bottom: 14px; line-height: 1.8; }
+    .model-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin: 20px 0; }
+    .model-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 20px; }
+    .model-badge { display: inline-block; font-size: 0.76rem; font-weight: 700; color: var(--accent-blue); background: rgba(56, 189, 248, 0.12); padding: 2px 10px; border-radius: 12px; margin-bottom: 8px; }
+    .model-card h3 { font-size: 1.05rem; color: #f8fafc; margin-bottom: 8px; }
+    .model-card p { font-size: 0.88rem; color: var(--text-muted); margin-bottom: 0; line-height: 1.65; }
+    .faq-item { margin-bottom: 16px; background: var(--bg-card); padding: 20px; border-radius: 8px; border: 1px solid var(--border); }
+    .faq-q { font-weight: 700; margin-bottom: 8px; color: var(--accent-blue); font-size: 0.98rem; }
+    .faq-a { color: #cbd5e1; font-size: 0.92rem; line-height: 1.7; }
+    a.inline-link { color: var(--accent-blue); text-decoration: underline; text-underline-offset: 3px; }
+
     /* Footer */
     .site-footer { background: #020617; border-top: 1px solid var(--border); padding: 50px 0 30px; color: var(--text-muted); font-size: 0.88rem; }
     .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 40px; margin-bottom: 40px; }
@@ -280,6 +294,7 @@
 
     @media (max-width: 768px) {
       h1 { font-size: 1.6rem; }
+      .model-grid { grid-template-columns: 1fr; }
       .footer-grid { grid-template-columns: 1fr; gap: 24px; }
       .sim-card { padding: 20px; }
     }
@@ -337,6 +352,35 @@
           }
         ]
       }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "なぜ診断結果ではAP Computer Science AやAP Statisticsが先頭に配置されるのですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AP理数4科目には学問的な前提依存関係（Prerequisite）があるためです。AP CS AとAP Statisticsは微積分を前提とせず中学代数（Algebra 1）修了後から着手できるため、G7〜G9の初期段階に適しています。一方、AP Physics Cは微積分を言語として用いるため、AP Calculus BCの修了または並行履修後に配置する構成が合理的です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "高校1年生（G10）からスタートする場合でも、大学出願（G12秋）までに間に合いますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい、間に合います。G10スタートでは出願評価と大学単位認定の双方で比重が最も大きいAP Calculus BC（G10）とAP Physics C（G11）の主要2科目へリソースを集中し、必要に応じてCS AやStatisticsを組み合わせることで、G12秋の出願締切までに理数ポートフォリオを完成させます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "診断で提案されたプランに『再受験リカバリー枠』が含まれている理由は何ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AP試験は年1回（5月）のみ実施されるため、G11の1回限りの一発勝負にすると体調不良や出題傾向の変化でScore 3〜4に留まった際に修復が効きません。1年早く初受験を配置して合格水準を確保し、翌年にScore 5へ引き上げられる余白を最初から設計に組み込むことで、心理的負荷を抑えながら高スコア到達率を高めます。"
+          }
+        }
+      ]
     }
   ]
 }
@@ -433,6 +477,50 @@
 </div>
 </div>
 </section>
+
+<section class="guide-section">
+<h2>学年別 診断モデル例（3つの代表的パターン）</h2>
+<p>本シミュレーターは、米国大学の出願締切（G12秋）と College Board の科目間依存関係から逆算し、現在の学年ごとに最も再現性の高い履修順序を提示します。代表的な3パターンの設計意図は以下の通りです。</p>
+<div class="model-grid">
+<div class="model-card">
+<span class="model-badge">MODEL 1：G7（中1）スタート</span>
+<h3>理数4科目＋全科目リカバリー設計</h3>
+<p>G7で <a class="inline-link" href="/ap-computer-science-a/">AP CS A</a>、G8で <a class="inline-link" href="/ap-statistics/">AP Statistics</a>、G9で <a class="inline-link" href="/ap-calculus-bc/">AP Calculus BC</a>、G10で <a class="inline-link" href="/ap-physics-c/">AP Physics C</a> を年1科目ずつ着実に履修。すべての科目で翌年の再受験枠を確保できるため、部活動や学校GPAと両立しながら G11 までに4科目 Score 5 を仕上げられます。</p>
+</div>
+<div class="model-card">
+<span class="model-badge">MODEL 2：G9（中3）スタート</span>
+<h3>目的別3分岐（コース X / Y / Z）</h3>
+<p>G9時点の数学・プログラミング経験に応じ、CS A＆統計の2科目同時受講（コースX）、統計先行の数学・物理特化（コースY）、Java先行のCS重視（コースZ）の3経路から選定。G10で Calculus BC、G11で Physics C へ接続し、出願前に主要スコアを確定します。</p>
+</div>
+<div class="model-card">
+<span class="model-badge">MODEL 3：G10（高1）スタート</span>
+<h3>出願インパクト重視・主要2科目集中</h3>
+<p>G11の5月（出願前最後の本試験）まで残り2回の受験機会を最大活用するため、工学部・CS専攻で単位認定数と評価比重が最も大きい AP Calculus BC（G10）と AP Physics C（G11）へ集中投資します。G10終了後に必要に応じて Calculus BC の再受験枠も活用可能です。</p>
+</div>
+</div>
+</section>
+
+<section class="guide-section">
+<h2>診断結果を活用するための次のステップ</h2>
+<p>本シミュレーターで提示されるシークエンスは、標準的な学年別モデルです。実際には「学校の数学進度（日本の数I・II・III / 米国 Algebra 2・Precalculus / IB MYP）」「TI-84グラフ電卓の習熟度」「日本国内での外部受験枠の締切（例年9月前後）」を踏まえた微調整が重要になります。</p>
+<p>志望大学ごとの単位認定・学費圧縮額を合わせて試算したい方は <a class="inline-link" href="/calculator/">AP単位認定シミュレーター</a>、詳細なコース全体系は <a class="inline-link" href="/g7-roadmap/">学年別 AP理数戦略ロードマップ</a>、日本での受験手続きは <a class="inline-link" href="/guides/ap-exam-cost-and-external-registration-japan/">AP試験の費用・外部受験ガイド</a> をあわせてご参照ください。</p>
+</section>
+
+<section class="guide-section" style="border-bottom: none;">
+<h2>APロードマップ診断に関するよくある質問（Q&amp;A）</h2>
+<div class="faq-item">
+<div class="faq-q">Q. なぜ診断結果ではAP Computer Science AやAP Statisticsが先頭に配置されるのですか？</div>
+<div class="faq-a">AP理数4科目には学問的な前提依存関係（Prerequisite）があるためです。AP CS AとAP Statisticsは微積分を前提とせず中学代数（Algebra 1）修了後から着手できるため、G7〜G9の初期段階に適しています。一方、AP Physics Cは微積分を言語として用いるため、AP Calculus BCの修了または並行履修後に配置する構成が合理的です。</div>
+</div>
+<div class="faq-item">
+<div class="faq-q">Q. 高校1年生（G10）からスタートする場合でも、大学出願（G12秋）までに間に合いますか？</div>
+<div class="faq-a">はい、間に合います。G10スタートでは出願評価と大学単位認定の双方で比重が最も大きいAP Calculus BC（G10）とAP Physics C（G11）の主要2科目へリソースを集中し、必要に応じてCS AやStatisticsを組み合わせることで、G12秋の出願締切までに理数ポートフォリオを完成させます。</div>
+</div>
+<div class="faq-item">
+<div class="faq-q">Q. 診断で提案されたプランに『再受験リカバリー枠』が含まれている理由は何ですか？</div>
+<div class="faq-a">AP試験は年1回（5月）のみ実施されるため、G11の1回限りの一発勝負にすると体調不良や出題傾向の変化でScore 3〜4に留まった際に修復が効きません。1年早く初受験を配置して合格水準を確保し、翌年にScore 5へ引き上げられる余白を最初から設計に組み込むことで、心理的負荷を抑えながら高スコア到達率を高めます。</div>
+</div>
+</section>
 </div>
 <!-- 全ページ共通 Footer -->
 <footer class="site-footer">
@@ -440,7 +528,7 @@
 <div class="footer-grid">
 <div class="footer-brand">
 <div class="footer-logo"><span class="logo-accent">AP</span> STEM PATH</div>
-<p class="footer-desc">G7（中1）からの戦略的AP受験。リカバリー設計と専門指導でG11までに理数最難関4科目のScore 5完全制覇を目指します。</p>
+<p class="footer-desc">G7（中1）からの戦略的AP受験。リカバリー設計と専門指導でG11までに理数4科目のScore 5獲得を目指します。</p>
 </div>
 <div class="footer-col">
 <div class="footer-heading">ロードマップ &amp; 概要</div>

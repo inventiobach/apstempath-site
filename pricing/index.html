@@ -272,6 +272,12 @@
     }
     .next-step-button:hover { background: #7dd3fc; }
 
+    .faq-item { margin-bottom: 16px; background: var(--bg-card); padding: 20px; border-radius: 8px; border: 1px solid var(--border); }
+    .faq-q { font-weight: 700; margin-bottom: 8px; color: var(--accent-blue); font-size: 0.98rem; }
+    .faq-a { color: #cbd5e1; font-size: 0.92rem; line-height: 1.7; }
+    .compare-table th { width: auto; font-size: 0.9rem; padding: 13px 14px; }
+    .compare-table td { font-size: 0.9rem; padding: 13px 14px; line-height: 1.6; }
+
     /* Footer Styles */
     .site-footer { background: #020617; border-top: 1px solid var(--border); padding: 50px 0 30px; color: var(--text-muted); font-size: 0.88rem; }
     .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 40px; margin-bottom: 40px; }
@@ -345,6 +351,35 @@
           }
         ]
       }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "月額18,000円（週1回90分）以外に、季節講習費や教材費・システム管理費はかかりますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "一切かかりません。入会金・教材費・施設/システム管理費はすべて0円であり、オンライン手書き添削に使用する液晶ペンタブレット等の機材も無償で提供します。必要な費用は受講コマ数に応じた月額授業料のみです。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "1科目あたり週何コマ（月額いくら）の受講が一般的ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "G7〜G9で年1科目ずつ計画的に進める標準ペースでは、週1コマ（90分・月額18,000円）で十分にAP本試験（Score 5水準）へ到達できます。G9〜G10で2科目を並行受講する場合や、試験直前期に過去問FRQ添削を強化したい場合のみ、希望に応じて週2コマ（月額36,000円）へ柔軟に増減可能です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "AP試験本体の受験料は授業料に含まれますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AP試験の受験料はCollege Boardおよび試験実施校へ直接納付する実費となり、授業料には含まれません。米国外の公式受験料は1科目129ドル、日本国内の受け入れ校で外部生として受験する場合の総額目安は1科目あたり約3万円前後です。"
+          }
+        }
+      ]
     }
   ]
 }
@@ -406,7 +441,7 @@
 <header class="page-header">
 <div class="breadcrumb">SIMPLE &amp; TRANSPARENT PRICING</div>
 <h1>いただくのは、授業料だけ。</h1>
-<p class="lead">入会金なし、教材費なし、諸経費なし。入塾から6年間変わらない安心の定額制で、受講生一人ひとりの「Score 5」完全制覇をバックアップします。</p>
+<p class="lead">入会金なし、教材費なし、諸経費なし。入塾から6年間変わらない定額制で、受講生一人ひとりの AP 理数4科目 Score 5 獲得を長期的に支援します。</p>
 </header>
 <!-- 料金ハイライト -->
 <section class="content-section">
@@ -486,6 +521,74 @@
   <a href="/guides/ap-exam-cost-and-external-registration-japan/" style="color: var(--accent-blue); font-weight: 700; font-size: 0.95rem; text-decoration: none;">【2026-27最新】AP試験の費用・受験料と日本での外部受験の現実・申込手順を読む ➔</a>
 </div>
 </section>
+
+<!-- 他社・一般予備校との料金構造比較 -->
+<section class="content-section">
+<h2>一般的なAP対策塾・オンライン個別指導との料金構造比較</h2>
+<p>海外大学進学・AP対策を謳う専門塾やオンライン家庭教師は、入会金・高額なパッケージ契約・直前講習の追加請求により年間総額が60万〜150万円以上に膨らむケースが珍しくありません。AP STEM PATH は広告宣伝費や仲介マージンを排し、代表講師による直接指導に特化することで、長期継続しやすい透明な定額制を維持しています。</p>
+<div class="table-wrapper">
+<table class="compare-table">
+<thead>
+<tr>
+<th>比較項目</th>
+<th>AP STEM PATH</th>
+<th>一般的な海外大・AP専門個別指導</th>
+<th>大手予備校・映像教材型</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>月額授業料（週1回90分）</strong></td>
+<td><strong style="color:var(--accent-green);">18,000円（税込・定額）</strong></td>
+<td>40,000〜90,000円前後</td>
+<td>20,000〜45,000円前後</td>
+</tr>
+<tr>
+<td><strong>入会金・教材費・諸経費</strong></td>
+<td><strong style="color:var(--accent-green);">すべて 0円</strong></td>
+<td>入会金 3万〜10万円＋教材・管理費</td>
+<td>入会金 3万〜5万円＋季節講習費</td>
+</tr>
+<tr>
+<td><strong>担当講師</strong></td>
+<td>代表講師・済木明人が直接指導<br>（阪大院工・元μITRON/JVM開発者）</td>
+<td>大学生アルバイト〜契約講師<br>（講師により品質差が生じやすい）</td>
+<td>収録映像視聴または集団講義</td>
+</tr>
+<tr>
+<td><strong>FRQ手書き添削（Rubric準拠）</strong></td>
+<td><strong>無償ペンタブで1行ずつ直接添削</strong></td>
+<td>オプション別料金または簡易解説</td>
+<td>自己採点中心（個別赤入れなし）</td>
+</tr>
+<tr>
+<td><strong>価格改定保証</strong></td>
+<td><strong>入塾から6年間据え置き保証</strong></td>
+<td>学年上昇・科目難化に伴い値上げ</td>
+<td>高2・高3で講座追加により増加</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p style="font-size:0.86rem; color:var(--text-muted);">※他社相場は国内・オンラインの帰国生・AP専門個別指導サービスの一般的な公表価格帯に基づく目安です。また、小3〜中2（G3〜G8）のプレAP基盤指導は姉妹校 <a href="https://stemprepath.com/pricing/" target="_blank" rel="noopener" style="color:var(--accent-blue);">STEMPrepath（同額の月額18,000円・6年間据え置き）↗</a> にてシームレスに提供しています。</p>
+</section>
+
+<!-- 料金に関するQ&A -->
+<section class="content-section" style="border-bottom: none;">
+<h2>料金・受講システムに関するよくある質問（Q&amp;A）</h2>
+<div class="faq-item">
+<div class="faq-q">Q. 月額18,000円（週1回90分）以外に、季節講習費や教材費・システム管理費はかかりますか？</div>
+<div class="faq-a">一切かかりません。入会金・教材費・施設/システム管理費はすべて0円であり、オンライン手書き添削に使用する液晶ペンタブレット等の機材も無償で提供します。必要な費用は受講コマ数に応じた月額授業料のみです。</div>
+</div>
+<div class="faq-item">
+<div class="faq-q">Q. 1科目あたり週何コマ（月額いくら）の受講が一般的ですか？</div>
+<div class="faq-a">G7〜G9で年1科目ずつ計画的に進める標準ペースでは、週1コマ（90分・月額18,000円）で十分にAP本試験（Score 5水準）へ到達できます。G9〜G10で2科目を並行受講する場合や、試験直前期に過去問FRQ添削を強化したい場合のみ、希望に応じて週2コマ（月額36,000円）へ柔軟に増減可能です。</div>
+</div>
+<div class="faq-item">
+<div class="faq-q">Q. AP試験本体の受験料は授業料に含まれますか？</div>
+<div class="faq-a">AP試験の受験料はCollege Boardおよび試験実施校へ直接納付する実費となり、授業料には含まれません。米国外の公式受験料は1科目129ドル、日本国内の受け入れ校で外部生として受験する場合の総額目安は1科目あたり約3万円前後です。</div>
+</div>
+</section>
 </div>
 <!-- 次ステップ導線（無料受講相談 ＆ 代表講師紹介へ） -->
 <div class="container">
@@ -507,7 +610,7 @@
 <div class="footer-grid">
 <div class="footer-brand">
 <div class="footer-logo"><span class="logo-accent">AP</span> STEM PATH</div>
-<p class="footer-desc">G7（中1）からの戦略的AP受験。リカバリー設計と専門指導でG11までに理数最難関4科目のScore 5完全制覇を目指します。</p>
+<p class="footer-desc">G7（中1）からの戦略的AP受験。リカバリー設計と専門指導でG11までに理数4科目のScore 5獲得を目指します。</p>
 </div>
 <div class="footer-col">
 <div class="footer-heading">ロードマップ &amp; 概要</div>
