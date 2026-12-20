@@ -5,7 +5,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>代表講師紹介・指導理念 | AP STEM PATH</title>
-<meta content="AP STEM PATH代表講師・済木明人のプロフィールと指導理念。大阪大学大学院修了、元OS・JVM開発者としての圧倒的専門知識と、College Board Rubricに準拠した個別の手書きFRQ添削指導。" name="description"/>
+<meta content="AP STEM PATH代表講師・済木明人のプロフィールと指導理念。大阪大学大学院修了・元μITRON/JVM開発者としての工学的知見と、College Board Rubricに準拠した1対1の手書きFRQ添削指導。" name="description"/>
 <link href="https://apstempath.com/about/" rel="canonical"/>
 <style>
     :root {
@@ -278,6 +278,10 @@
     }
     .next-step-button:hover { background: #7dd3fc; }
 
+    .faq-item { margin-bottom: 16px; background: var(--bg-card); padding: 20px; border-radius: 8px; border: 1px solid var(--border); }
+    .faq-q { font-weight: 700; margin-bottom: 8px; color: var(--accent-blue); font-size: 0.98rem; }
+    .faq-a { color: #cbd5e1; font-size: 0.92rem; line-height: 1.7; }
+
     /* Footer Styles */
     .site-footer { background: #020617; border-top: 1px solid var(--border); padding: 50px 0 30px; color: var(--text-muted); font-size: 0.88rem; }
     .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 40px; margin-bottom: 40px; }
@@ -352,6 +356,35 @@
           }
         ]
       }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "なぜ英語のAP試験対策を『日本語の思考 × 英語のFRQ出力』で指導するのですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "極限・連続性・推測統計・メモリ参照といった抽象度の高い数理概念は、最も認知負荷が低く論理の解像度が高い母語（日本語）で原理から理解する方が速く深く定着します。母語で強固な概念骨格を作ったうえでCollege Board採点基準に沿った英語表現へマッピングするハイブリッド方式が、インター校生にも日本の学校生にも最も再現性の高い指導法です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "すべての授業を代表講師・済木明人自身が直接担当するのですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。AP STEM PATHおよび姉妹校STEMPrepathの授業・手書きFRQ添削・ロードマップ診断は、すべて代表講師の済木明人が1対1で直接担当します。大学生アルバイト講師等への外注は一切行っておりません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "海外駐在中（北米・欧州・アジア等）でもオンラインで指導を受けられますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい、国内外のインターナショナルスクール生・現地校生・日本の学校生すべてにオンラインで対応しています。時差に合わせたスケジュール調整や、ペンタブレットを用いたリアルタイムの手書き添削指導を実施しています。"
+          }
+        }
+      ]
     }
   ]
 }
@@ -413,7 +446,7 @@
 <header class="page-header">
 <div class="breadcrumb">INSTRUCTOR &amp; PHILOSOPHY</div>
 <h1>代表講師紹介 ＆ 指導理念</h1>
-<p class="lead">単なる試験対策の域を超え、計算機科学と数学の深層構造を熟知したプロフェッショナルが、一人ひとりの「Score 5」完全制覇まで伴走します。</p>
+<p class="lead">単なる受験テクニックの暗記ではなく、計算機科学と応用数学の深層構造を熟知したエンジニア出身の代表講師が、一人ひとりの AP Score 5 獲得まで1対1で伴走します。</p>
 </header>
 <!-- プロフィール -->
 <section class="content-section">
@@ -431,10 +464,13 @@
           高度な論理構築と厳格なシステム設計が要求されるソフトウェアエンジニアリングの現場で、基幹システムの開発に直接従事してきたエンジニア・教育者。
         </p>
 <ul class="profile-history-list">
-<li>リアルタイムオペレーティングシステム（<strong>μITRON</strong>）の開発に従事</li>
-<li>Java言語の実行エンジンである <strong>Java Virtual Machine (JVM)</strong> の内部構造開発に従事</li>
-<li>現在、中高生を対象としたAP理数最難関4科目の専門指導を行う「AP STEM PATH」代表講師</li>
+<li>リアルタイムオペレーティングシステム（<strong>μITRON</strong>）のカーネル・組み込みシステム開発に従事</li>
+<li>Java言語の実行基盤である <strong>Java Virtual Machine (JVM)</strong> の内部構造開発に従事</li>
+<li>中高生向け AP理数4科目専門指導「AP STEM PATH」および小中学生向けプレAP基盤「<a href="https://stemprepath.com/" target="_blank" rel="noopener" style="color:var(--accent-blue);">STEMPrepath ↗</a>」代表講師</li>
 </ul>
+<p style="margin-top: 16px; margin-bottom: 0; font-size: 0.94rem; color: #cbd5e1; line-height: 1.8;">
+組み込みOSやJVMの内部開発では、「メモリ番地が1バイトずれる」「境界条件を1つ見落とす」だけでシステム全体が停止します。この<strong>第一原理から仕様を検証する工学的厳密さ</strong>は、College BoardのAP採点基準（Scoring Rubric）が求める「前提条件の明記」「境界値処理」「論理的因果の一貫性」と本質的に同じ構造を持っています。表面的な公式暗記ではなく、数式やコードが動く仕組みそのものを対話で解き明かすことが当塾の指導の根幹です。
+</p>
 </div>
 </section>
 <!-- ★ 復活：当塾の4大指導理念 -->
@@ -445,7 +481,7 @@
 <div class="philosophy-card">
 <div class="philosophy-card-title">1. 「動く原理」から理解する本質指導</div>
 <p class="philosophy-card-desc">
-            公式の丸暗記やパターン学習を排除。JVM内部開発者としての視点を活かし、Javaのメモリ挙動（CS A）や微分方程式の物理的背景（Physics C）を本質から叩き込みます。
+            公式の丸暗記やパターン学習を排し、JVM内部開発者としての視点を活かし、Javaのメモリ挙動（CS A）や微分方程式の物理的背景（Physics C）を第一原理から丁寧に定着させます。
           </p>
 </div>
 <div class="philosophy-card">
@@ -475,6 +511,29 @@
         </p>
 </div>
 </section>
+
+<!-- ハイブリッド指導哲学 ＆ FAQ -->
+<section class="content-section">
+<h2>「思考は母語（日本語）、出力は世界標準の英語」のハイブリッド設計</h2>
+<p>インターナショナルスクールや海外現地校で英語オンリーの数学・理科を受けている生徒の中にも、高校の AP Calculus BC や AP Physics C に進んだ途端、「英単語の定義は言えるのに、未知のFRQ問題で立式できない」という現象に直面するケースが少なくありません。</p>
+<p>これは日常会話の英語力（BICS）と、高度な抽象概念を操作する学術思考言語（CALP）のギャップによるものです。当塾では、極限・推測統計・微分方程式・オブジェクト指向といった抽象概念を、<strong>思考の解像度が最も高い日本語で原理から腹落ちさせたうえで、College Board採点官が減点できない厳密な英語FRQフォーマットへ1対1でマッピングする</strong>ハイブリッド指導を一貫して実践しています。</p>
+</section>
+
+<section class="content-section" style="border-bottom: none;">
+<h2>指導体制に関するよくある質問（Q&amp;A）</h2>
+<div class="faq-item">
+<div class="faq-q">Q. なぜ英語のAP試験対策を『日本語の思考 × 英語のFRQ出力』で指導するのですか？</div>
+<div class="faq-a">極限・連続性・推測統計・メモリ参照といった抽象度の高い数理概念は、最も認知負荷が低く論理の解像度が高い母語（日本語）で原理から理解する方が速く深く定着します。母語で強固な概念骨格を作ったうえでCollege Board採点基準に沿った英語表現へマッピングするハイブリッド方式が、インター校生にも日本の学校生にも最も再現性の高い指導法です。</div>
+</div>
+<div class="faq-item">
+<div class="faq-q">Q. すべての授業を代表講師・済木明人自身が直接担当するのですか？</div>
+<div class="faq-a">はい。AP STEM PATHおよび姉妹校STEMPrepathの授業・手書きFRQ添削・ロードマップ診断は、すべて代表講師の済木明人が1対1で直接担当します。大学生アルバイト講師等への外注は一切行っておりません。</div>
+</div>
+<div class="faq-item">
+<div class="faq-q">Q. 海外駐在中（北米・欧州・アジア等）でもオンラインで指導を受けられますか？</div>
+<div class="faq-a">はい、国内外のインターナショナルスクール生・現地校生・日本の学校生すべてにオンラインで対応しています。時差に合わせたスケジュール調整や、ペンタブレットを用いたリアルタイムの手書き添削指導を実施しています。</div>
+</div>
+</section>
 </div>
 <!-- 次ステップ導線（ロードマップへ） -->
 <div class="container">
@@ -482,7 +541,7 @@
 <div class="next-step-card">
 <div class="next-step-label">NEXT STEP</div>
 <h3 class="next-step-title">学年別「Score 5」戦略ロードマップを見る ➔</h3>
-<p class="next-step-desc">G7スタートの王道プランから、G8〜G10スタートの途中参入ショートカット（コースX/Y/Z）まで。完全攻略シークエンスを解明。</p>
+<p class="next-step-desc">G7スタートの標準プランから、G8〜G10スタートの途中参入プラン（コースX/Y/Z）まで、学年別の履修シークエンスを体系化しています。</p>
 <a class="next-step-button" href="/g7-roadmap/">戦略ロードマップを見る</a>
 </div>
 </div>
@@ -493,7 +552,7 @@
 <div class="footer-grid">
 <div class="footer-brand">
 <div class="footer-logo"><span class="logo-accent">AP</span> STEM PATH</div>
-<p class="footer-desc">G7（中1）からの戦略的AP受験。リカバリー設計と専門指導でG11までに理数最難関4科目のScore 5完全制覇を目指します。</p>
+<p class="footer-desc">G7（中1）からの戦略的AP受験。リカバリー設計と専門指導でG11までに理数4科目のScore 5獲得を目指します。</p>
 </div>
 <div class="footer-col">
 <div class="footer-heading">ロードマップ &amp; 概要</div>

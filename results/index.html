@@ -258,6 +258,18 @@
     }
     .next-step-button:hover { background: #7dd3fc; }
 
+    .table-wrap { overflow-x: auto; margin: 22px 0; border: 1px solid var(--border); border-radius: 8px; background: #0b1220; }
+    .results-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; min-width: 580px; }
+    .results-table th { background: var(--bg-card); color: var(--accent-blue); text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--border); font-weight: 700; }
+    .results-table td { padding: 11px 14px; border-bottom: 1px solid rgba(51, 65, 85, 0.7); color: #cbd5e1; line-height: 1.6; vertical-align: top; }
+    .results-table tr:last-child td { border-bottom: none; }
+    .story-card { background: var(--bg-card); border: 1px solid var(--border); border-left: 4px solid var(--accent-blue); border-radius: 8px; padding: 22px; margin-bottom: 18px; }
+    .story-card h3 { color: #f8fafc; font-size: 1.08rem; margin-bottom: 8px; }
+    .story-card p { font-size: 0.93rem; color: #cbd5e1; margin-bottom: 0; line-height: 1.75; }
+    .faq-item { margin-bottom: 16px; background: var(--bg-card); padding: 20px; border-radius: 8px; border: 1px solid var(--border); }
+    .faq-q { font-weight: 700; margin-bottom: 8px; color: var(--accent-blue); font-size: 0.98rem; }
+    .faq-a { color: #cbd5e1; font-size: 0.92rem; line-height: 1.7; }
+
     /* Footer Styles */
     .site-footer { background: #020617; border-top: 1px solid var(--border); padding: 50px 0 30px; color: var(--text-muted); font-size: 0.88rem; }
     .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 40px; margin-bottom: 40px; }
@@ -330,6 +342,35 @@
           }
         ]
       }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "初回のAP受験でScore 3やScore 4だった場合、翌年の再受験でScore 5へ上げることは現実的ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい、非常に現実的です。当塾の受講生データでも、ST009がG9のAP CS A Score 4からG10でScore 5へ到達し、ST006がG7のAP CS A Score 3からG8でScore 4へ伸ばすなど、初回の本番経験でFRQの時間配分と減点箇所を特定した翌年の再受験は高い再現性でスコアが上昇します。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "日本の一般的な学校に通う中学生・高校生でも、これらの受講生と同じペースで合格できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可能です。日本の学校は代数・関数の基礎計算力が高く、母語（日本語）で概念の本質を深く理解したうえでCollege Board基準の英語FRQ記述へ接続する方式との相性が非常に良好です。外部受験の申込締切（例年9月前後）を把握し計画的に準備すれば、日本国内の学校在籍のままAP Score 5を取得できます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "小3〜中1の段階からこれらの実績につなげるには、どこから始めるべきですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "小3〜中2（G3〜G8）の段階では、姉妹プラットフォームのSTEMPrepathにて、高校数I・II相当の代数基盤、TI-84グラフ電卓の操作、PythonからJavaへの段階的移行を先行構築します。その土台があることで、G7〜G9でAP CS A・AP Statistics・AP Calculus BCへ無理なく接続できます。"
+          }
+        }
+      ]
     }
   ]
 }
@@ -404,9 +445,9 @@
           </p>
 </div>
 <div class="insight-card">
-<div class="insight-title">💡 2. G9（中3）での最難関2科目直撃撃破</div>
+<div class="insight-title">💡 2. G9（中3）での理数コア2科目 同時Score 5達成</div>
 <p class="insight-desc">
-            生徒ST008は、G9（中3）の段階でAP CS AとAP Calculus BCの理数二大最難関科目において双方とも「Score 5」を同時獲得。出願に向けた圧巻のアドバンテージを確立しています。
+            生徒ST008は、G9（中3）の段階でAP CS AとAP Calculus BCの理数主要2科目において双方とも「Score 5」を同時獲得。高校課程の早い段階で出願上の強固な実績を確立しています。
           </p>
 </div>
 </div>
@@ -455,7 +496,7 @@
 <div>
 <div class="student-header">
 <span class="student-id">生徒 ST009</span>
-<span class="student-tag">G9-G10 連続攻略</span>
+<span class="student-tag">G9-G10 連続達成</span>
 </div>
 <div class="score-row">
 <span class="subject-name">AP Computer Science A (G9 ➔ G10)</span>
@@ -569,6 +610,65 @@
 </div>
 </div>
 </section>
+
+<!-- 受講生別スコア推移サマリー表 ＆ つまずき克服ストーリー -->
+<section class="content-section">
+<h2>代表ケースに見る「つまずきの克服」とスコア上昇の要因</h2>
+<p>AP理数科目のスコアを Score 3〜4 から満点（Score 5）へ引き上げるプロセスでは、新しい公式を暗記すること以上に<strong>「College Board Rubric 上の定型減点を手書き添削で潰す工程」</strong>が効果を発揮します。代表的な3名の推移と改善点は以下の通りです。</p>
+<div class="table-wrap">
+<table class="results-table">
+<thead>
+<tr>
+<th>受講生ID</th>
+<th>受験学年・科目推移</th>
+<th>スコア推移</th>
+<th>ブレイクスルーの具体要因</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>ST006</strong><br>（小5スタート生）</td>
+<td>G7: AP CS A ➔ G8: AP CS A再受験＆AP Statistics初受験 ➔ G9: Calc BC挑戦中</td>
+<td>CS A: <strong>3 ➔ 4</strong><br>Stats: <strong>3</strong>（中2一発合格）</td>
+<td>小5から <a href="https://stemprepath.com/" target="_blank" rel="noopener" style="color:var(--accent-blue);">STEMPrepath</a> で高校代数とTI-84を先行習得。G7での本番経験後、FRQの1行添削で配列境界ミスを解消しG8で2科目同時合格。</td>
+</tr>
+<tr>
+<td><strong>ST008</strong><br>（中3 / G9）</td>
+<td>G9: AP Calculus BC ＆ AP Computer Science A 同時受験</td>
+<td>Calc BC: <strong>5</strong><br>CS A: <strong>5</strong></td>
+<td>MVT/IVTの連続性条件・広義積分の極限記法・Javaの参照型チェックを日本語で原理定着させ、英語FRQの減点項目をゼロ化。</td>
+</tr>
+<tr>
+<td><strong>ST009</strong><br>（G9 ➔ G10）</td>
+<td>G9: AP CS A ➔ G10: AP CS A再受験＆AP Calculus BC初受験</td>
+<td>CS A: <strong>4 ➔ 5</strong><br>Calc BC: <strong>5</strong></td>
+<td>G9のScore 4分析から2次元配列の境界条件と仕様読み落としを特定。翌年にCS AでScore 5へ到達しつつCalculus BCも初受験でScore 5獲得。</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<div class="story-card">
+<h3>小3スタート生（現 G7 / 中1）の進行事例：年齢枠にとらわれない原理指導</h3>
+<p>上記の既受験生に続き、小学3年生から母語（日本語）で代数構造と「0と1のメモリ動作」を学んできた現G7受講生は、詰め込み型ドリルを一切用いずに中1時点で高校2年課程「数学II（複素数・高次方程式・微積分）」へ到達し、現在G7での AP Computer Science A 初挑戦に向けて仕上げを進めています（詳細は姉妹校の <a href="https://stemprepath.com/guides/seventh-grader-tackles-ap-csa-real-case/" target="_blank" rel="noopener" style="color:var(--accent-blue);">中学生AP挑戦・合格ケーススタディ ↗</a> でも公開しています）。</p>
+</div>
+</section>
+
+<section class="content-section" style="border-bottom: none;">
+<h2>受験実績・再受験設計に関するよくある質問（Q&amp;A）</h2>
+<div class="faq-item">
+<div class="faq-q">Q. 初回のAP受験でScore 3やScore 4だった場合、翌年の再受験でScore 5へ上げることは現実的ですか？</div>
+<div class="faq-a">はい、非常に現実的です。当塾の受講生データでも、ST009がG9のAP CS A Score 4からG10でScore 5へ到達し、ST006がG7のAP CS A Score 3からG8でScore 4へ伸ばすなど、初回の本番経験でFRQの時間配分と減点箇所を特定した翌年の再受験は高い再現性でスコアが上昇します。</div>
+</div>
+<div class="faq-item">
+<div class="faq-q">Q. 日本の一般的な学校に通う中学生・高校生でも、これらの受講生と同じペースで合格できますか？</div>
+<div class="faq-a">可能です。日本の学校は代数・関数の基礎計算力が高く、母語（日本語）で概念の本質を深く理解したうえでCollege Board基準の英語FRQ記述へ接続する方式との相性が非常に良好です。外部受験の申込締切（例年9月前後）を把握し計画的に準備すれば、日本国内の学校在籍のままAP Score 5を取得できます。</div>
+</div>
+<div class="faq-item">
+<div class="faq-q">Q. 小3〜中1の段階からこれらの実績につなげるには、どこから始めるべきですか？</div>
+<div class="faq-a">小3〜中2（G3〜G8）の段階では、姉妹プラットフォームの <a href="https://stemprepath.com/" target="_blank" rel="noopener" style="color:var(--accent-blue);">STEMPrepath ↗</a> にて、高校数I・II相当の代数基盤、TI-84グラフ電卓の操作、PythonからJavaへの段階的移行を先行構築します。その土台があることで、G7〜G9でAP CS A・AP Statistics・AP Calculus BCへ無理なく接続できます。</div>
+</div>
+</section>
 </div>
 <!-- 次ステップ導線（無料受講相談 ＆ 料金案内へ） -->
 <div class="container">
@@ -590,7 +690,7 @@
 <div class="footer-grid">
 <div class="footer-brand">
 <div class="footer-logo"><span class="logo-accent">AP</span> STEM PATH</div>
-<p class="footer-desc">G7（中1）からの戦略的AP受験。リカバリー設計と専門指導でG11までに理数最難関4科目のScore 5完全制覇を目指します。</p>
+<p class="footer-desc">G7（中1）からの戦略的AP受験。リカバリー設計と専門指導でG11までに理数4科目のScore 5獲得を目指します。</p>
 </div>
 <div class="footer-col">
 <div class="footer-heading">ロードマップ &amp; 概要</div>
