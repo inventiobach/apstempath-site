@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-
 <html lang="ja">
 <head>
 <meta charset="utf-8"/>
-<title>AP微積分（Calculus BC / AB）完全対策【2027】Score 5攻略とFRQ添削 | AP STEM PATH</title>
-<meta content="AP微積分（AP Calculus BC / AB）で満点Score 5を取る最短戦略。ABを飛ばしてBCを受験すべき理由、テイラー級数・MVT等のRubric採点基準、手書きFRQ減点回避法を解説。中3でBC Score 5輩出・無料診断あり。" name="description"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AP微積分（Calculus BC / AB）専門対策【2027】Score 5基準とFRQ論証指導 | AP STEM PATH</title>
+<meta content="AP微積分（AP Calculus BC / AB）でScore 5を目指す専門対策。ABを統合してBCを受験する合理的根拠、College Board公式Unit配点表、FRQ時間配分と減点基準（MVT・広義積分・テイラー級数）を一次情報に基づき解説します。" name="description"/>
 <link href="https://apstempath.com/ap-calculus-bc/" rel="canonical"/>
 <style>
     :root {
@@ -24,13 +24,12 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       background-color: var(--bg-dark);
       color: var(--text-main);
-      line-height: 1.7;
+      line-height: 1.75;
     }
 
     .container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
 
     /* 全ページ共通 Header */
-        /* 全ページ共通 Header (完全統一レイアウト & レスポンシブ) */
     .site-header {
       background: rgba(15, 23, 42, 0.95);
       border-bottom: 1px solid var(--border);
@@ -111,9 +110,7 @@
     .cta-nav-item:hover {
       background: #7dd3fc !important;
     }
-    .dropdown {
-      position: relative;
-    }
+    .dropdown { position: relative; }
     .dropdown-menu {
       display: none;
       position: absolute;
@@ -138,9 +135,7 @@
       height: 12px;
       display: block;
     }
-    .dropdown:hover .dropdown-menu {
-      display: block;
-    }
+    .dropdown:hover .dropdown-menu { display: block; }
     .dropdown-menu a {
       display: block;
       padding: 10px 16px;
@@ -183,44 +178,112 @@
     }
 
     /* Page Header */
-    .page-header { padding: 40px 0 30px; border-bottom: 1px solid var(--border); }
-    .breadcrumb { font-size: 0.85rem; color: var(--accent-blue); margin-bottom: 12px; font-weight: 700; letter-spacing: 0.5px; }
-    h1 { font-size: 2.1rem; line-height: 1.3; font-weight: 800; margin-bottom: 15px; }
-    .lead { font-size: 1.05rem; color: var(--text-muted); }
+    .page-header { padding: 44px 0 32px; border-bottom: 1px solid var(--border); }
+    .breadcrumb { font-size: 0.82rem; color: var(--accent-blue); margin-bottom: 12px; font-weight: 700; letter-spacing: 0.8px; }
+    h1 { font-size: 2.05rem; line-height: 1.35; font-weight: 800; margin-bottom: 16px; }
+    .lead { font-size: 1.02rem; color: var(--text-muted); line-height: 1.8; }
 
-    .content-section { padding: 45px 0; border-bottom: 1px solid var(--border); }
-    h2 { font-size: 1.5rem; color: var(--text-main); margin-bottom: 20px; border-left: 4px solid var(--accent-blue); padding-left: 12px; }
-    h3 { font-size: 1.2rem; color: var(--accent-blue); margin: 25px 0 12px; }
+    .content-section { padding: 44px 0; border-bottom: 1px solid var(--border); }
+    h2 { font-size: 1.45rem; color: var(--text-main); margin-bottom: 20px; border-left: 4px solid var(--accent-blue); padding-left: 12px; line-height: 1.4; }
+    h3 { font-size: 1.15rem; color: var(--accent-blue); margin: 26px 0 12px; }
     p { margin-bottom: 16px; color: #cbd5e1; font-size: 0.98rem; }
+    a.inline-link { color: var(--accent-blue); text-decoration: underline; text-underline-offset: 3px; }
+    a.inline-link:hover { color: #7dd3fc; }
 
     .feature-box {
       background: var(--bg-card);
       border: 1px solid var(--border);
       border-radius: 8px;
       padding: 24px;
-      margin: 25px 0;
+      margin: 24px 0;
     }
-    .feature-title { font-weight: 700; color: var(--accent-green); margin-bottom: 10px; font-size: 1.1rem; }
+    .feature-title { font-weight: 700; color: var(--accent-green); margin-bottom: 10px; font-size: 1.06rem; }
+
+    .data-table-wrap {
+      overflow-x: auto;
+      margin: 22px 0;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: #0b1220;
+    }
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      min-width: 600px;
+    }
+    .data-table th {
+      background: var(--bg-card);
+      color: var(--accent-blue);
+      text-align: left;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .data-table td {
+      padding: 11px 14px;
+      border-bottom: 1px solid rgba(51, 65, 85, 0.7);
+      color: #cbd5e1;
+      vertical-align: top;
+      line-height: 1.6;
+    }
+    .data-table tr:last-child td { border-bottom: none; }
+    .bc-tag {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--accent-blue);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 4px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 1px 6px;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+    .table-note {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: -12px;
+      margin-bottom: 20px;
+    }
 
     .compare-box {
       background: #020617;
       border: 1px solid var(--border);
-      border-radius: 6px;
+      border-radius: 8px;
       padding: 20px;
       margin: 20px 0;
     }
-    .bad-example { border-left: 4px solid var(--accent-red); padding-left: 15px; margin-bottom: 15px; }
+    .bad-example { border-left: 4px solid var(--accent-red); padding-left: 15px; margin-bottom: 16px; }
     .good-example { border-left: 4px solid var(--accent-green); padding-left: 15px; }
-    .example-title { font-weight: 700; font-size: 0.9rem; margin-bottom: 5px; }
+    .example-title { font-weight: 700; font-size: 0.92rem; margin-bottom: 6px; }
 
     .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-top: 20px; }
     .topic-card { background: var(--bg-card); border: 1px solid var(--border); padding: 20px; border-radius: 8px; }
-    .topic-card h4 { color: var(--accent-blue); margin-bottom: 8px; font-size: 1.05rem; }
-    .topic-card p { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0; line-height: 1.5; }
+    .topic-card h4 { color: var(--accent-blue); margin-bottom: 8px; font-size: 1.03rem; }
+    .topic-card p { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0; line-height: 1.65; }
+
+    .related-links-box {
+      background: rgba(30, 41, 59, 0.6);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px 24px;
+      margin-top: 24px;
+    }
+    .related-links-box ul {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0 0;
+    }
+    .related-links-box li {
+      margin-bottom: 8px;
+      font-size: 0.92rem;
+    }
 
     .faq-item { margin-bottom: 16px; background: var(--bg-card); padding: 20px; border-radius: 8px; border: 1px solid var(--border); }
     .faq-q { font-weight: 700; margin-bottom: 8px; color: var(--accent-blue); font-size: 1rem; }
-    .faq-a { color: #cbd5e1; font-size: 0.92rem; line-height: 1.6; }
+    .faq-a { color: #cbd5e1; font-size: 0.93rem; line-height: 1.7; }
 
     .next-step-container { margin: 50px 0 20px; }
     .next-step-card {
@@ -232,8 +295,8 @@
       box-shadow: 0 4px 20px rgba(56, 189, 248, 0.15);
     }
     .next-step-label { color: var(--accent-blue); font-size: 0.8rem; font-weight: 800; letter-spacing: 1px; margin-bottom: 8px; }
-    .next-step-title { font-size: 1.4rem; color: #f8fafc; font-weight: 800; margin-bottom: 10px; }
-    .next-step-desc { color: var(--text-muted); font-size: 0.95rem; max-width: 600px; margin: 0 auto 20px; }
+    .next-step-title { font-size: 1.35rem; color: #f8fafc; font-weight: 800; margin-bottom: 10px; }
+    .next-step-desc { color: var(--text-muted); font-size: 0.95rem; max-width: 620px; margin: 0 auto 20px; }
     .next-step-button {
       display: inline-block;
       background: var(--accent-blue);
@@ -258,7 +321,7 @@
     .footer-bottom { text-align: center; border-top: 1px solid #1e293b; padding-top: 20px; font-size: 0.8rem; }
 
     @media (max-width: 768px) {
-      h1 { font-size: 1.6rem; }
+      h1 { font-size: 1.55rem; }
       .grid-2 { grid-template-columns: 1fr; }
       .footer-grid { grid-template-columns: 1fr; gap: 24px; }
     }
@@ -270,15 +333,15 @@
   "@graph": [
     {
       "@type": "EducationalOrganization",
-      "@id": "/#organization",
+      "@id": "https://apstempath.com/#organization",
       "name": "AP STEM PATH",
       "url": "https://apstempath.com/",
       "logo": "https://apstempath.com/assets/logo.png",
-      "description": "G7〜G10学年別AP理数最難関4科目（CS A / Statistics / Calculus BC / Physics C）専門指導塾。AP Exam Score 5獲得に特化したデータ駆動型指導方針。",
+      "description": "G7〜G10学年別AP理数4科目（CS A / Statistics / Calculus BC / Physics C）専門オンライン指導。College Board採点基準に基づく手書きFRQ添削と論理定着を提供。",
       "founder": {
         "@type": "Person",
-        "name": "Founder & Lead Instructor",
-        "jobTitle": "Lead STEM Educator & AI Architect",
+        "name": "済木 明人",
+        "jobTitle": "代表講師（大阪大学大学院工学研究科修了 / 元μITRON・JVM開発者）",
         "knowsAbout": [
           "AP Calculus BC Exam Prep & Score 5 Strategy",
           "AP Computer Science A Java Programming & FRQ Scoring",
@@ -286,37 +349,53 @@
           "AP Physics C Mechanics & Electromagnetism",
           "College Board AP Scoring Rubric Optimization"
         ]
-      },
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "AP STEM Score 5 Intensive Courses",
-        "itemListElement": [
-          {
-            "@type": "Course",
-            "name": "AP Computer Science A Mastery",
-            "courseCode": "CSA-5",
-            "url": "/ap-computer-science-a/"
-          },
-          {
-            "@type": "Course",
-            "name": "AP Calculus BC Intensive",
-            "courseCode": "CALC-BC-5",
-            "url": "/ap-calculus-bc/"
-          },
-          {
-            "@type": "Course",
-            "name": "AP Statistics Mastery",
-            "courseCode": "STATS-5",
-            "url": "/ap-statistics/"
-          },
-          {
-            "@type": "Course",
-            "name": "AP Physics C Intensive",
-            "courseCode": "PHYS-C-5",
-            "url": "/ap-physics-c/"
-          }
-        ]
       }
+    },
+    {
+      "@type": "Course",
+      "name": "AP Calculus BC（微積分）専門対策コース",
+      "description": "College Board公式CED（Unit 1〜10）と採点基準（Scoring Rubric）に完全準拠したAP Calculus BCの1対1手書き添削指導。",
+      "url": "https://apstempath.com/ap-calculus-bc/",
+      "provider": {
+        "@id": "https://apstempath.com/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "AP Calculus ABを受験せずに、最初からCalculus BCを受験しても問題ありませんか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Precalculus（日本の数I・A・II・Bの関数・三角関数・指数対数）の基盤が整っていれば問題ありません。AP Calculus BCの試験範囲にはABの全範囲（Unit 1〜8）が100%含まれており、さらにBCを受験するとAB範囲のみの公式スコア（AB Subscore）も同時に発行されます。大学出願時期（G12秋）から逆算すると、ABとBCに2年間を費やすより、1年でBCを体系的に仕上げる方が合理的です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "AP Calculus BCの記述式問題（FRQ）で、計算結果が合っているのに減点される主な理由は何ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "College Boardの採点基準（Scoring Rubric）では、最終数値だけでなく論証の厳密さが個別に配点されています。代表例は、平均値の定理（MVT）や中間値の定理（IVT）で連続性・微分可能性の前提条件を書き漏らすこと、広義積分で極限記号（lim）を使わず無限大を直接代入すること、および電卓必須問題で数学的立式を書かず電卓のコマンド名や数値だけを書くことなどです。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "日本の高校数学（数III）を学んでいれば、AP Calculus BCの対策は不要ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "日本の数IIIは計算技術・微分積分の基礎体力として大きな強みになりますが、そのままではScore 5に届かない領域が3つあります。第一にUnit 10のテイラー級数・マクローリン級数およびラグランジュの剰余項（Lagrange Error Bound）、第二にオイラー法やロジスティック微分方程式、第三にTI-84グラフ電卓による数値微分・数値積分と英語FRQの単位付き文脈解釈です。これらをピンポイントで補完する必要があります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "AP Calculus BCでScore 5を取得すると、米国の大学ではどの程度の単位認定が受けられますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "大学と専攻により異なりますが、多くの米国トップ州立大学（UC Berkeley, UCLA, University of Michigan, Georgia Tech等）では1年次の微分積分2学期分（Calculus I & II相当：計8単位前後）が認定または免除されます。CMU SCSやMIT、Stanford等の私立最難関校でも、1年次基礎微積分の免除（Placement）により初年度から多変数微積分（Multivariable Calculus）や線形代数へ直接進級できます。"
+          }
+        }
+      ]
     }
   ]
 }
@@ -337,7 +416,6 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-
     gtag('config', 'G-G474CNMCQT');
   </script>
 </head>
@@ -384,112 +462,304 @@
 </nav>
 </div>
 </header>
+
 <div class="container">
 <header class="page-header">
-<div class="breadcrumb">SUBJECT SPECIALIZED GUIDE</div>
-<h1>AP微積分（Calculus BC）完全攻略法<br/>ABジャンプオーバー＆「Score 5」獲得ロードマップ</h1>
-<p class="lead">なぜABを挟まず直接BCを狙うのか？高校数学の最高峰・AP微積分（Calculus BC / AB）を効率的に制覇し、Taylor Polynomials（テイラー級数）や採点基準（Rubric）の前提条件明記を完備する圧倒的攻略ガイド。</p>
+<div class="breadcrumb">SUBJECT SPECIALIZED GUIDE / AP CALCULUS BC</div>
+<h1>AP Calculus BC（微積分）専門対策ガイド<br/>AB統合履修とScore 5基準の論証設計</h1>
+<p class="lead">米国大学STEM・CS・経済系専攻の出願において中核となる AP Calculus BC（大学1年次・2学期分の微分積分学相当）。College Board公式CEDの出題比率、FRQ時間配分、および採点基準（Scoring Rubric）に基づく論証・減点回避の実務を整理します。</p>
 </header>
+
 <section class="content-section">
-<h2>1. なぜ「AB」をスキップして「BC」に直接挑むのか？</h2>
-<p>多くの学校ではCalculus ABを1年受講した後にBCに進むカリキュラムを採用していますが、大学出願のタイムライン（G11までのポートフォリオ完成）を考慮すると、これは大きな時間のロスになります。</p>
-<p>AP Calculus BCの試験範囲は、<strong>ABの内容（全8ユニット）を100%内包</strong>し、そこに「Unit 9 (Parametric/Vector/Polar)」と「Unit 10 (Infinite Sequences and Series)」を追加した構造になっています。</p>
+<h2>1. なぜ「Calculus AB」を経由せず「Calculus BC」を直接履修するのか</h2>
+<p>多くのインターナショナルスクールや米国現地校では、1年目に AP Calculus AB を履修し、翌年に AP Calculus BC へ進む2年構成を採用しています。しかし、米国大学の出願締切（G12の秋）から逆算し、高校在学中に <a class="inline-link" href="/ap-physics-c/">AP Physics C</a> や他の理数APまで計画的に履修する場合、微積分に2年間を割く設計は時間的な制約を生みやすくなります。</p>
+<p>AP Calculus BC のカリキュラムは、<strong>AP Calculus AB の全8ユニットを100%包含</strong>したうえで、積分技法の発展（部分積分・部分分数分解・広義積分）、オイラー法・ロジスティックモデル、さらに <strong>Unit 9（媒介変数・ベクトル・極座標）</strong> と <strong>Unit 10（無限級数・テイラー展開）</strong> を加えた構造になっています。</p>
+
 <div class="feature-box">
-<div class="feature-title">Calculus BCに直接挑む3つの合理的理由</div>
-<p style="margin-bottom:10px; font-size:0.95rem; line-height: 1.8;">
-          1. <strong>AB Subscore セーフティネット:</strong> BCを受験すると、ABに相当する範囲だけのスコア（AB Subscore）が同時に公式発行されます。BC全体で仮に伸び悩んでも、AB分野でScore 4や5を獲得していれば単位認定や実績として認められます。<br/>
-          2. <strong>AP Physics C への必須ブリッジ:</strong> 最難関の AP Physics C (Mechanics / E&amp;M) を攻略するには、微分方程式やTaylor級数、ベクトル解析の完修が絶対条件となります。<br/>
-          3. <strong>CS A / Stats で鍛えた論理思考の直結:</strong> 事前にアルゴリズムや統計推論を学んできた生徒にとって、関数の極限や級数の収束判定は極めて自然に理解できる領域です。
-        </p>
+<div class="feature-title">Calculus BC を直接選択する3つの合理的根拠</div>
+<p style="margin-bottom:0; font-size:0.95rem; line-height: 1.85;">
+1. <strong>AB Subscore の同時発行（セーフティネット）：</strong> BC試験を受験すると、BC全体の総合スコア（1〜5）に加えて、AB範囲に該当する問題のみから算出される公式の「AB Subscore（1〜5）」が同時発行されます。仮に級数分野で伸び悩んでも、AB Subscore が 4〜5 であれば Calculus I 相当の実力証明・単位認定として認められます。<br/>
+2. <strong>大学単位認定と飛び級効果の差：</strong> UC Berkeley、University of Michigan、Georgia Tech などの主要工科・州立大学では、AB が1学期分（4単位前後）の認定にとどまる一方、BC の Score 5 は <strong>2学期分（Calculus I &amp; II：計8単位前後）</strong> の認定または免除に直結します。<br/>
+3. <strong>AP Physics C への必須前提：</strong> 微積分ベース物理（Mechanics / E&amp;M）で頻出する変数分離型微分方程式や面積分・線積分を無理なく扱うには、G10（高1）頃までに Calculus BC を修了しておく構成が最も合理的です。
+</p>
 </div>
 </section>
+
 <section class="content-section">
-<h2>2. College Board Rubricの最大の落とし穴：定理の「前提条件（Conditions）」明記</h2>
-<p>AP Calculus BCの記述式（FRQ）において、毎年数千人の受験生が<strong>「計算は完璧なのに、前提条件をひとこと抜かしただけで失点する」</strong>という罠に直面します。</p>
-<p>特に<strong>平均値の定理（Mean Value Theorem: MVT）</strong>、<strong>中間値の定理（Intermediate Value Theorem: IVT）</strong>、および<strong>極値の定理（Extreme Value Theorem: EVT）</strong>を答案で使用する際、College Boardの採点官（Rader）は条件の明記を絶対条件として求めてきます。</p>
-<h3>MVT（平均値の定理）適用時の答案比較</h3>
+<h2>2. College Board 公式 Unit別出題ウェイトと試験構成（一次情報）</h2>
+<p>AP Calculus BC の得点計画を立てるうえで不可欠なのが、College Board が公式 Course and Exam Description（CED）で定めている <strong>Unit 1〜10 の出題比率</strong> の正確な把握です。特に BC 固有範囲である <strong>Unit 9（11–12%）と Unit 10（17–18%）の2ユニットだけで全体の約3割</strong> を占める点は、AB と決定的に異なる設計上の特徴です。</p>
+
+<h3>College Board 公式 Unit別 出題ウェイト表（BC vs AB 比較）</h3>
+<div class="data-table-wrap">
+<table class="data-table">
+<thead>
+<tr>
+<th>Unit</th>
+<th>単元名（College Board CED）</th>
+<th>BC 出題比率</th>
+<th>AB 出題比率</th>
+<th>BC固有の重要トピック</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Unit 1</strong></td>
+<td>Limits and Continuity（極限と連続性）</td>
+<td>4–7%</td>
+<td>10–12%</td>
+<td>ABと共通（連続性の3条件・IVT）</td>
+</tr>
+<tr>
+<td><strong>Unit 2</strong></td>
+<td>Differentiation: Definition &amp; Fundamental Properties</td>
+<td>4–7%</td>
+<td>10–12%</td>
+<td>ABと共通（導関数の定義・基本微分則）</td>
+</tr>
+<tr>
+<td><strong>Unit 3</strong></td>
+<td>Differentiation: Composite, Implicit, Inverse</td>
+<td>4–7%</td>
+<td>9–13%</td>
+<td>ABと共通（合成・陰関数・逆三角関数）</td>
+</tr>
+<tr>
+<td><strong>Unit 4</strong></td>
+<td>Contextual Applications of Differentiation</td>
+<td>6–9%</td>
+<td>10–15%</td>
+<td>ABと共通（関連変化率・ロピタルの定理）</td>
+</tr>
+<tr>
+<td><strong>Unit 5</strong></td>
+<td>Analytical Applications of Differentiation</td>
+<td>8–11%</td>
+<td>15–18%</td>
+<td>ABと共通（MVT・EVT・極値・凹凸判定）</td>
+</tr>
+<tr>
+<td><strong>Unit 6</strong></td>
+<td>Integration and Accumulation of Change</td>
+<td><strong>17–20%</strong></td>
+<td>17–20%</td>
+<td>部分積分・部分分数分解・広義積分 <span class="bc-tag">BC追加</span></td>
+</tr>
+<tr>
+<td><strong>Unit 7</strong></td>
+<td>Differential Equations（微分方程式）</td>
+<td>6–9%</td>
+<td>6–12%</td>
+<td>オイラー法・ロジスティックモデル <span class="bc-tag">BC追加</span></td>
+</tr>
+<tr>
+<td><strong>Unit 8</strong></td>
+<td>Applications of Integration（積分の応用）</td>
+<td>6–9%</td>
+<td>10–15%</td>
+<td>曲線の長さ（Arc Length） <span class="bc-tag">BC追加</span></td>
+</tr>
+<tr>
+<td><strong>Unit 9</strong></td>
+<td>Parametric, Polar, and Vector-Valued Functions</td>
+<td><strong>11–12%</strong></td>
+<td>出題なし</td>
+<td>媒介変数速度/加速度・極座標面積 <span class="bc-tag">BC専用</span></td>
+</tr>
+<tr>
+<td><strong>Unit 10</strong></td>
+<td>Infinite Sequences and Series（無限級数）</td>
+<td><strong>17–18%</strong></td>
+<td>出題なし</td>
+<td>収束判定・テイラー級数・ラグランジュ誤差 <span class="bc-tag">BC専用</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="table-note">※出典：College Board AP Calculus AB and BC Course and Exam Description（CED）。</p>
+
+<h3>試験時間・配点構成・グラフ電卓（TI-84 Plus CE）使用ルール</h3>
+<p>本試験は合計 <strong>3時間15分</strong> で実施され、選択式（Section I：50%）と自由記述式（Section II：50%）の合計点（108点満点換算）により Score 1〜5 が決定されます。例年の Score 5 カットオフラインは概ね全体の <strong>60%前後（約62〜68/108点）</strong> で推移しており、満点を狙う場合でも「全問を完璧に解き切る」必要はなく、<strong>部分点（Rubric Points）を確実に積み上げ、定型減点をゼロにする設計</strong> が合否を分けます。</p>
+
+<div class="data-table-wrap">
+<table class="data-table">
+<thead>
+<tr>
+<th>セクション</th>
+<th>形式・問題数</th>
+<th>制限時間</th>
+<th>配点比率</th>
+<th>電卓使用</th>
+<th>時間配分と実務上の注意点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Section I Part A</strong></td>
+<td>MCQ 30問</td>
+<td>60分</td>
+<td>33.3%</td>
+<td><strong>禁止</strong></td>
+<td>1問2分目安。手計算による正確な代数変形・置換/部分積分・級数判定が必須。</td>
+</tr>
+<tr>
+<td><strong>Section I Part B</strong></td>
+<td>MCQ 15問</td>
+<td>45分</td>
+<td>16.7%</td>
+<td><strong>必須</strong></td>
+<td>1問3分目安。非初等関数の数値積分 <code>fnInt</code>・数値微分 <code>nDeriv</code>・交点探索をTI-84で即処理。</td>
+</tr>
+<tr>
+<td><strong>Section II Part A</strong></td>
+<td>FRQ 2問<br>（各9点＝18点）</td>
+<td>30分</td>
+<td>16.7%</td>
+<td><strong>必須</strong></td>
+<td><strong>1問15分厳守</strong>。数学的立式を明記したうえで電卓で小数第3位まで算出し、単位付きの英語で文脈解釈を記述。</td>
+</tr>
+<tr>
+<td><strong>Section II Part B</strong></td>
+<td>FRQ 4問<br>（各9点＝36点）</td>
+<td>60分</td>
+<td>33.3%</td>
+<td><strong>禁止</strong></td>
+<td><strong>1問15分厳守</strong>。FRQ 6 は例年 Unit 10（テイラー/マクローリン級数・収束半径・誤差評価）が出題される定位置。</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section class="content-section">
+<h2>3. College Board Rubric（採点基準）の減点ポイント：減点答案 vs 満点答案の具体対比</h2>
+<p>AP Calculus BC の自由記述（FRQ）では、日本の大学入試で高い計算力を持つ生徒であっても、<strong>「数値は合っているのに Rubric の要件を1行落としただけで 1〜2 点を失う」</strong> 事例が頻発します。College Board の採点官（Reader）は、公表されている厳格な採点ガイドラインに沿って項目別に採点するため、次の2パターンの記述作法を身体化することが不可欠です。</p>
+
+<h3>対比①：平均値の定理（MVT）適用時の前提条件明記</h3>
+<p>平均値の定理（MVT）・中間値の定理（IVT）・極値の定理（EVT）を用いる設問では、対象区間での連続性（Continuous）および微分可能性（Differentiable）の明示が独立した採点項目になります。</p>
 <div class="compare-box">
 <div class="bad-example">
-<div class="example-title" style="color:var(--accent-red);">❌ 減点される回答（1〜2点の失点）</div>
-<p style="font-size:0.9rem; margin:0; color:#94a3b8; line-height:1.6;">
-            "By MVT, $\frac{f(5) - f(1)}{5 - 1} = f'(c) = 2$, so there exists $c \in (1, 5)$ where $f'(c) = 2$."<br/>
-<span style="color:var(--accent-red); font-size:0.8rem;">※ 理由：計算自体は完全に正しいが、$f(x)$ が「連続」かつ「微分可能」である条件を明記していないため、MVTポイントが剥奪される。</span>
+<div class="example-title" style="color:var(--accent-red);">✕ 減点される答案例（前提条件の欠落：1〜2点失点）</div>
+<p style="font-size:0.9rem; margin:0; color:#94a3b8; line-height:1.65;">
+"By MVT, $\frac{f(5) - f(1)}{5 - 1} = f'(c) = 2$, so there exists $c \in (1, 5)$ where $f'(c) = 2$."<br/>
+<span style="color:var(--accent-red); font-size:0.82rem;">※減点理由：平均変化率の計算は正しいが、$f(x)$ が閉区間 $[1,5]$ で連続・開区間 $(1,5)$ で微分可能である根拠を示していないため、定理適用の正当化ポイントが付与されない。</span>
 </p>
 </div>
 <div class="good-example">
-<div class="example-title" style="color:var(--accent-green);">⭕️ 満点を獲得するRubric適合回答</div>
-<p style="font-size:0.9rem; margin:0; color:#e2e8f0; line-height:1.6;">
-            "<strong>Since $f(x)$ is differentiable on $(1, 5)$, it is also continuous on $[1, 5]$.</strong> Therefore, by the Mean Value Theorem, there exists at least one value $c$ in $(1, 5)$ such that $f'(c) = \frac{f(5) - f(1)}{5 - 1} = 2$."<br/>
-<span style="color:var(--accent-green); font-size:0.8rem;">※ 理由：DifferentiableおよびContinuousの前提条件を冒頭で提示し、論理的帰結としてMVTを適用しているため完全満点。</span>
+<div class="example-title" style="color:var(--accent-green);">◯ 満点（Score 5基準）を満たす答案例</div>
+<p style="font-size:0.9rem; margin:0; color:#e2e8f0; line-height:1.65;">
+"<strong>Since $f(x)$ is differentiable on $(1, 5)$, $f(x)$ is also continuous on $[1, 5]$.</strong> By the Mean Value Theorem, there exists at least one value $c \in (1, 5)$ such that $f'(c) = \frac{f(5) - f(1)}{5 - 1} = 2$."<br/>
+<span style="color:var(--accent-green); font-size:0.82rem;">※満点理由：Differentiability ➔ Continuity の論理関係を冒頭で宣言したうえで MVT を適用しており、すべての採点項目を満たす。</span>
+</p>
+</div>
+</div>
+
+<h3>対比②：広義積分（Improper Integral）とロピタルの定理における極限記法</h3>
+<p>Unit 6 の広義積分や Unit 4 の不定形極限では、記号の厳密な使い方がそのまま合否（Linkage Error 判定）に直結します。</p>
+<div class="compare-box">
+<div class="bad-example">
+<div class="example-title" style="color:var(--accent-red);">✕ 減点される答案例（無限大の直接代入・不適切な等号連鎖）</div>
+<p style="font-size:0.9rem; margin:0; color:#94a3b8; line-height:1.65;">
+$\int_1^{\infty} \frac{1}{x^2}\,dx = \left[-\frac{1}{x}\right]_1^{\infty} = -\frac{1}{\infty} - (-1) = 1$<br/>
+<span style="color:var(--accent-red); font-size:0.82rem;">※減点理由：$\infty$ は実数ではないため積分上限へ直接代入する記法は Rubric 上で無効（Improper integral limit notation の1点を喪失）。同様に、ロピタルの定理で $\lim = \frac{0}{0}$ と等号で結ぶ記法も即減点となる。</span>
+</p>
+</div>
+<div class="good-example">
+<div class="example-title" style="color:var(--accent-green);">◯ 満点（Score 5基準）を満たす答案例</div>
+<p style="font-size:0.9rem; margin:0; color:#e2e8f0; line-height:1.65;">
+$\int_1^{\infty} \frac{1}{x^2}\,dx = \mathbf{\lim_{b \to \infty}} \int_1^{b} x^{-2}\,dx = \mathbf{\lim_{b \to \infty}} \left[-\frac{1}{x}\right]_1^{b} = \lim_{b \to \infty} \left(-\frac{1}{b} + 1\right) = 1$<br/>
+<span style="color:var(--accent-green); font-size:0.82rem;">※満点理由：変数 $b$ を導入して $\lim_{b \to \infty}$ を明示的に記述し、極限評価の直前まで記号を落とさず処理しているため完全満点。</span>
 </p>
 </div>
 </div>
 </section>
+
 <section class="content-section">
-<h2>3. 最難関領域：Unit 10 (Series) と Lagrange Error Bound の攻略</h2>
-<p>AP Calculus BCで Score 5 を獲得できるかどうかを分ける最大の決戦場が <strong>Unit 10（Infinite Sequences and Series）</strong> です。</p>
-<p>当塾では、単なる数式の丸暗記ではなく、幾何学的イメージと代数操作を完全に一致させるオリジナル指導を行います。</p>
+<h2>4. BC特有の4大重点領域（Unit 6発展・Unit 7・Unit 9・Unit 10）</h2>
+<p>AB 既修者や日本の高校数学（数II・数III）の履修者が Calculus BC で失点しやすいのは、以下の4領域に集中しています。当塾では、公式の暗記ではなく幾何学的イメージと論理導出を一致させた1対1の液晶ペンタブレット添削でこれらを体系化します。</p>
 <div class="grid-2">
 <div class="topic-card">
-<h4>収束判定法（Convergence Tests）の体系化</h4>
-<p>Integral Test, Ratio Test, Alternating Series Test, Comparison Test の選択チャートを頭の中に構築し、問題を見た瞬間に最適な判定法を叩き出すトレーニング。</p>
+<h4>Unit 10：級数収束判定法の体系化</h4>
+<p>nth-Term Test、Geometric/p-Series、Integral Test、Direct/Limit Comparison、Alternating Series Test、Ratio Test の適用順序と条件記述（正項性・単調減少性・連続性）を整理し、収束半径と端点の収束判定まで確実に処理します。</p>
 </div>
 <div class="topic-card">
-<h4>Taylor / Maclaurin Polynomials の導出</h4>
-<p>$e^x, \sin(x), \cos(x), \frac{1}{1-x}$ などの基本級数展開をベースに、合成・微分・積分による迅速なマクローリン級数の生成。</p>
+<h4>Unit 10：Taylor / Maclaurin 級数と Lagrange Error Bound</h4>
+<p>$e^x, \sin x, \cos x, \frac{1}{1-x}$ の基本展開から合成・微分・積分による一般項生成を習熟し、FRQ 6 で頻出する誤差上限 $|R_n(x)| \le \frac{M}{(n+1)!}|x-c|^{n+1}$ における $M$ の特定と根拠明示を訓練します。</p>
 </div>
 <div class="topic-card">
-<h4>Lagrange Error Bound（誤差の評価）</h4>
-<p>多くの受験生が諦める「誤差の上限評価」。$|R_n(x)| \le \frac{M}{(n+1)!}|x-c|^{n+1}$ における最大値 $M$ の特定手順を完全パターン化。</p>
+<h4>Unit 9：媒介変数・ベクトル運動・極座標面積</h4>
+<p>平面運動における速度ベクトル $\langle x'(t), y'(t) \rangle$・速さ・総移動距離と、極座標曲線 $r = f(\theta)$ の面積 $\frac{1}{2}\int_\alpha^\beta r^2\,d\theta$ および共有領域の交点設定（TI-84 での正確な角度特定）を扱います。</p>
 </div>
 <div class="topic-card">
-<h4>微分方程式とEuler's Method</h4>
-<p>変数分離法（Separable Differential Equations）における積分定数 $C$ の即時特定と、オイラー法（Euler's Method）の数値近似ステップ。</p>
+<h4>Unit 7：微分方程式と Euler's Method / Logistic Model</h4>
+<p>変数分離法における初期条件からの積分定数 $C$ の特定（絶対値の外し方と定義域の確認）、オイラー法によるステップ表の作成、ロジスティック曲線における変曲点（収容力 $L/2$）の解析を網羅します。</p>
 </div>
+</div>
+
+<div class="related-links-box">
+<div class="feature-title" style="color:var(--accent-blue); margin-bottom:6px;">関連する専門解説・英語技術リファレンス</div>
+<ul>
+<li>日本語戦略ガイド：<a class="inline-link" href="/guides/cmu-scs-ap-calculus-bc-21-120-strategy/">CMU SCS 合格戦略｜AP微積分 21-120 ＆ 15-112 単位免除</a></li>
+<li>日本語戦略ガイド：<a class="inline-link" href="/guides/uc-berkeley-georgia-tech-ap-credit-skip-strategy/">UC Berkeley・Georgia Tech での AP単位認定と上位コース直行</a></li>
+<li>英語FRQ技術解説：<a class="inline-link" href="/guides/ap-calculus-bc-lagrange-error-bound-taylor-series-mit/">Lagrange Error Bound &amp; Taylor Series Remainder Guide (EN)</a></li>
+<li>英語FRQ技術解説：<a class="inline-link" href="/guides/ap-calculus-bc-polar-parametric-vector-calculus-mit/">Parametric Motion &amp; Polar Area Integrals Guide (EN)</a></li>
+<li>英語FRQ技術解説：<a class="inline-link" href="/guides/ap-calculus-bc-improper-integrals-series-convergence-mit/">Improper Integrals &amp; Series Convergence Tests Guide (EN)</a></li>
+</ul>
 </div>
 </section>
+
 <section class="content-section">
-<h2>4. 受講生のプログレス：Calculus BCを完成させるロードマップ</h2>
-<p>早期からCS AやStatisticsでスコアを蓄積してきた受講生A君は、AP Calculus BCのScore 5獲得に向けて最終調整を行っています。</p>
+<h2>5. 指導アプローチと受講生の実証データ</h2>
+<p>AP STEM PATH では、代表講師（大阪大学大学院工学研究科修了・元μITRON/JVM開発者）が受講生と1対1で画面を共有し、手書きの途中式・極限記法・英語論証の1行1行をリアルタイムで赤入れ添削します。</p>
 <div class="feature-box" style="border-left: 4px solid var(--accent-green);">
-<div class="feature-title" style="color:var(--accent-green);">受講生A君の取り組み事例</div>
-<p style="margin-bottom:0; font-size:0.95rem; line-height:1.8;">
-          ・<strong>1年目:</strong> AP Calculus BC の最難関ユニット（Taylor Series / Differential Equations）を集中攻略。<br/>
-          ・<strong>本試験目標:</strong> 5月の本試験で Calculus BC の Score 5 を獲得し、同時に他科目のスコアも最終底上げ。<br/>
-<span style="color:var(--accent-blue); font-weight:700;">➔ 早めにCalculus BCを終わらせることで、AP Physics C（理数系最難関物理）への無敵の架け橋が完成します。</span>
+<div class="feature-title" style="color:var(--accent-green);">受講生の実測プログレス（抜粋）</div>
+<p style="margin-bottom:0; font-size:0.95rem; line-height:1.85;">
+・<strong>ST008（中3 / G9）：</strong> 計画的な代数・微積分の本質定着と FRQ 添削により、<strong>中3時点で AP Calculus BC Score 5（および AP CS A Score 5）を同時獲得</strong>。<br/>
+・<strong>ST006（現 G9 / 中3）：</strong> 小中学生部門（<a class="inline-link" href="https://stemprepath.com/" target="_blank" rel="noopener">STEMPrepath</a>）より継続し、G7で AP CS A 合格・G8で AP CS A Score 4＆AP Statistics 合格を経て、現在 G9 で AP Calculus BC Score 5 に向けて演習を仕上げ中。<br/>
+<span style="color:var(--accent-blue); font-weight:700;">➔ 詳細なスコア推移は <a class="inline-link" href="/results/">AP受験実績＆スコア推移データ</a>、志望校別の単位認定試算は <a class="inline-link" href="/calculator/">AP単位認定シミュレーター</a> でご確認いただけます。</span>
 </p>
 </div>
 </section>
+
 <section class="content-section">
-<h2>5. AP Calculus BCに関するQ&amp;A</h2>
+<h2>6. AP Calculus BC に関するよくある質問（Q&amp;A）</h2>
 <div class="faq-item">
-<div class="faq-q">Q. AP Calculus ABを受験せずに、いきなりCalculus BCを受験するのは無謀ですか？</div>
-<div class="faq-a">いいえ、全く無謀ではありません。AP Calculus BCのカリキュラムにはABの内容（微分・積分の基礎）が100%含まれており、単にUnit 9-10（極座標・パラメータ・Infinite Series/Taylor級数）が追加されているだけです。また、BCを受験すると『AB Subscore』も同時に取得できるため、最初からBCに絞って学習するのが最も時間効率の良い戦略です。</div>
+<div class="faq-q">Q. AP Calculus ABを受験せずに、最初からCalculus BCを受験しても問題ありませんか？</div>
+<div class="faq-a">Precalculus（日本の数I・A・II・Bの関数・三角関数・指数対数）の基盤が整っていれば問題ありません。AP Calculus BCの試験範囲にはABの全範囲（Unit 1〜8）が100%含まれており、さらにBCを受験するとAB範囲のみの公式スコア（AB Subscore）も同時に発行されます。大学出願時期（G12秋）から逆算すると、ABとBCに2年間を費やすより、1年でBCを体系的に仕上げる方が合理的です。</div>
 </div>
 <div class="faq-item">
-<div class="faq-q">Q. AP Calculus BCの記述式問題（FRQ）で計算結果が合っているのに減点される原因は何ですか？</div>
-<div class="faq-a">College Boardの採点基準（Rubric）では、平均値の定理（MVT）や中間値の定理（IVT）を適用する際に『関数 f(x) が閉区間で連続（Continuous）かつ開区間で微分可能（Differentiable）』という前提条件を明記していない場合、導出過程や答えが正しくても1〜2点のダイレクトな減点対象となります。</div>
+<div class="faq-q">Q. AP Calculus BCの記述式問題（FRQ）で、計算結果が合っているのに減点される主な理由は何ですか？</div>
+<div class="faq-a">College Boardの採点基準（Scoring Rubric）では、最終数値だけでなく論証の厳密さが個別に配点されています。代表例は、平均値の定理（MVT）や中間値の定理（IVT）で連続性・微分可能性の前提条件を書き漏らすこと、広義積分で極限記号（$\lim$）を使わず無限大を直接代入すること、および電卓必須問題で数学的立式を書かず電卓のコマンド名や数値だけを書くことなどです。</div>
+</div>
+<div class="faq-item">
+<div class="faq-q">Q. 日本の高校数学（数III）を学んでいれば、AP Calculus BCの対策は不要ですか？</div>
+<div class="faq-a">日本の数IIIは計算技術・微分積分の基礎体力として大きな強みになりますが、そのままではScore 5に届かない領域が3つあります。第一にUnit 10のテイラー級数・マクローリン級数およびラグランジュの剰余項（Lagrange Error Bound）、第二にオイラー法やロジスティック微分方程式、第三にTI-84グラフ電卓による数値微分・数値積分と英語FRQの単位付き文脈解釈です。これらをピンポイントで補完する必要があります。</div>
+</div>
+<div class="faq-item">
+<div class="faq-q">Q. AP Calculus BCでScore 5を取得すると、米国の大学ではどの程度の単位認定が受けられますか？</div>
+<div class="faq-a">大学と専攻により異なりますが、多くの米国トップ州立大学（UC Berkeley, UCLA, University of Michigan, Georgia Tech等）では1年次の微分積分2学期分（Calculus I &amp; II相当：計8単位前後）が認定または免除されます。CMU SCSやMIT、Stanford等の私立最難関校でも、1年次基礎微積分の免除（Placement）により初年度から多変数微積分（Multivariable Calculus）や線形代数へ直接進級できます。</div>
 </div>
 </section>
 </div>
+
 <!-- 次ステップ導線（AP Physics Cへ） -->
 <div class="container">
 <div class="next-step-container">
 <div class="next-step-card">
 <div class="next-step-label">NEXT ROADMAP STEP</div>
-<h3 class="next-step-title">AP Physics C (Mechanics &amp; E/M) 専科ページへ進む ➔</h3>
-<p class="next-step-desc">Calculus BC（微積分）を駆使し、最難関物理モデルを導出・攻略する最終ステップ。</p>
-<a class="next-step-button" href="/ap-physics-c/">AP Physics C の攻略法を見る</a>
+<h3 class="next-step-title">AP Physics C（Mechanics &amp; E&amp;M）専科ページへ進む ➔</h3>
+<p class="next-step-desc">Calculus BC で習得した微分方程式と積分の道具を用い、微積分ベース物理モデルを構築する次のステップを確認します。</p>
+<a class="next-step-button" href="/ap-physics-c/">AP Physics C の専門対策を見る</a>
 </div>
 </div>
 </div>
+
 <!-- 全ページ共通 Footer -->
 <footer class="site-footer">
 <div class="container">
 <div class="footer-grid">
 <div class="footer-brand">
 <div class="footer-logo"><span class="logo-accent">AP</span> STEM PATH</div>
-<p class="footer-desc">戦略的AP受験。リカバリー設計と専門指導でG11までに理数最難関4科目のScore 5完全制覇を目指します。</p>
+<p class="footer-desc">戦略的AP受験。リカバリー設計と専門指導でG11までに理数4科目のScore 5獲得を目指します。</p>
 </div>
 <div class="footer-col">
 <div class="footer-heading">ロードマップ &amp; 概要</div>
@@ -511,14 +781,14 @@
 <li><a href="/ap-statistics/">AP Statistics (統計)</a></li>
 <li><a href="/ap-calculus-bc/">AP Calculus BC (微積分)</a></li>
 <li><a href="/ap-physics-c/">AP Physics C (物理)</a></li>
-              <li><a href="/guides/">専門コラム</a></li>
-          <li><a href="/calculator/">AP単位認定シミュレーター</a></li>
-            <li><a href="/scholarship-simulator/">奨学金＆自己負担シミュレーター</a></li>
-          </ul>
+<li><a href="/guides/">専門コラム</a></li>
+<li><a href="/calculator/">AP単位認定シミュレーター</a></li>
+<li><a href="/scholarship-simulator/">奨学金＆自己負担シミュレーター</a></li>
+</ul>
 </div>
 </div>
 <div class="footer-bottom">
-<p>© 2026 AP STEM PATH  All rights reserved.</p>
+<p>© 2026 AP STEM PATH All rights reserved.</p>
 </div>
 </div>
 </footer>
