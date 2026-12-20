@@ -1,11 +1,10 @@
 <!DOCTYPE html>
-
 <html lang="ja">
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>AP Statistics（AP統計学）Score 5完全攻略｜TI-84・FRQ記述対策 | AP STEM PATH</title>
-<meta content="AP Statistics（AP統計学）でScore 5を獲得する専門指導。TI-84グラフ電卓の活用、カイ二乗検定・仮説検定の条件記述（Conditions）、FRQの「In Context」減点回避をRubric準拠で手書き個別添削します。" name="description"/>
+<title>AP Statistics（AP統計学）専門対策【2027改定対応】Score 5基準とFRQ論証指導 | AP STEM PATH</title>
+<meta content="AP Statistics（AP統計学）でScore 5を目指す専門対策。2027年5月からの新CED（5ユニット・FRQ4問）と旧9ユニット対応表、TI-84 Plus CE活用法、In Context記述・条件チェックのRubric減点回避法を一次情報に基づき解説します。" name="description"/>
 <link href="https://apstempath.com/ap-statistics/" rel="canonical"/>
 <style>
     :root {
@@ -25,13 +24,12 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       background-color: var(--bg-dark);
       color: var(--text-main);
-      line-height: 1.7;
+      line-height: 1.75;
     }
 
     .container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
 
     /* 全ページ共通 Header */
-        /* 全ページ共通 Header (完全統一レイアウト & レスポンシブ) */
     .site-header {
       background: rgba(15, 23, 42, 0.95);
       border-bottom: 1px solid var(--border);
@@ -65,9 +63,7 @@
       line-height: 1.2;
     }
     .site-logo .logo-accent,
-    .logo-accent {
-      color: var(--accent-blue);
-    }
+    .logo-accent { color: var(--accent-blue); }
     .nav-menu-toggle {
       display: none;
       background: transparent;
@@ -78,14 +74,7 @@
       border-radius: 6px;
       cursor: pointer;
     }
-    .nav-list {
-      display: flex;
-      list-style: none;
-      gap: 16px;
-      align-items: center;
-      margin: 0;
-      padding: 0;
-    }
+    .nav-list { display: flex; list-style: none; gap: 16px; align-items: center; margin: 0; padding: 0; }
     .nav-item {
       color: var(--text-muted);
       text-decoration: none !important;
@@ -95,9 +84,7 @@
       transition: color 0.2s;
       line-height: 1.5;
     }
-    .nav-item:hover, .nav-item.active {
-      color: var(--accent-blue);
-    }
+    .nav-item:hover, .nav-item.active { color: var(--accent-blue); }
     .cta-nav-item {
       background: var(--accent-blue);
       color: #0f172a !important;
@@ -109,12 +96,8 @@
       line-height: 1.4;
       transition: background 0.2s;
     }
-    .cta-nav-item:hover {
-      background: #7dd3fc !important;
-    }
-    .dropdown {
-      position: relative;
-    }
+    .cta-nav-item:hover { background: #7dd3fc !important; }
+    .dropdown { position: relative; }
     .dropdown-menu {
       display: none;
       position: absolute;
@@ -139,9 +122,7 @@
       height: 12px;
       display: block;
     }
-    .dropdown:hover .dropdown-menu {
-      display: block;
-    }
+    .dropdown:hover .dropdown-menu { display: block; }
     .dropdown-menu a {
       display: block;
       padding: 10px 16px;
@@ -151,10 +132,7 @@
       white-space: nowrap;
       line-height: 1.4;
     }
-    .dropdown-menu a:hover {
-      background: var(--border);
-      color: var(--accent-blue);
-    }
+    .dropdown-menu a:hover { background: var(--border); color: var(--accent-blue); }
     @media (max-width: 860px) {
       .nav-menu-toggle { display: block; }
       .main-nav {
@@ -184,44 +162,83 @@
     }
 
     /* Page Header */
-    .page-header { padding: 40px 0 30px; border-bottom: 1px solid var(--border); }
-    .breadcrumb { font-size: 0.85rem; color: var(--accent-blue); margin-bottom: 12px; font-weight: 700; letter-spacing: 0.5px; }
-    h1 { font-size: 2.1rem; line-height: 1.3; font-weight: 800; margin-bottom: 15px; }
-    .lead { font-size: 1.05rem; color: var(--text-muted); }
+    .page-header { padding: 44px 0 32px; border-bottom: 1px solid var(--border); }
+    .breadcrumb { font-size: 0.82rem; color: var(--accent-blue); margin-bottom: 12px; font-weight: 700; letter-spacing: 0.8px; }
+    h1 { font-size: 2.05rem; line-height: 1.35; font-weight: 800; margin-bottom: 16px; }
+    .lead { font-size: 1.02rem; color: var(--text-muted); line-height: 1.8; }
 
-    .content-section { padding: 45px 0; border-bottom: 1px solid var(--border); }
-    h2 { font-size: 1.5rem; color: var(--text-main); margin-bottom: 20px; border-left: 4px solid var(--accent-blue); padding-left: 12px; }
-    h3 { font-size: 1.2rem; color: var(--accent-blue); margin: 25px 0 12px; }
+    .content-section { padding: 44px 0; border-bottom: 1px solid var(--border); }
+    h2 { font-size: 1.45rem; color: var(--text-main); margin-bottom: 20px; border-left: 4px solid var(--accent-blue); padding-left: 12px; line-height: 1.4; }
+    h3 { font-size: 1.15rem; color: var(--accent-blue); margin: 26px 0 12px; }
     p { margin-bottom: 16px; color: #cbd5e1; font-size: 0.98rem; }
+    a.inline-link { color: var(--accent-blue); text-decoration: underline; text-underline-offset: 3px; }
+    a.inline-link:hover { color: #7dd3fc; }
 
     .feature-box {
       background: var(--bg-card);
       border: 1px solid var(--border);
       border-radius: 8px;
       padding: 24px;
-      margin: 25px 0;
+      margin: 24px 0;
     }
-    .feature-title { font-weight: 700; color: var(--accent-green); margin-bottom: 10px; font-size: 1.1rem; }
+    .feature-title { font-weight: 700; color: var(--accent-green); margin-bottom: 10px; font-size: 1.06rem; }
+
+    .data-table-wrap {
+      overflow-x: auto;
+      margin: 22px 0;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: #0b1220;
+    }
+    .data-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; min-width: 600px; }
+    .data-table th {
+      background: var(--bg-card);
+      color: var(--accent-blue);
+      text-align: left;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .data-table td {
+      padding: 11px 14px;
+      border-bottom: 1px solid rgba(51, 65, 85, 0.7);
+      color: #cbd5e1;
+      vertical-align: top;
+      line-height: 1.6;
+    }
+    .data-table tr:last-child td { border-bottom: none; }
+    .table-note { font-size: 0.82rem; color: var(--text-muted); margin-top: -12px; margin-bottom: 20px; }
 
     .compare-box {
       background: #020617;
       border: 1px solid var(--border);
-      border-radius: 6px;
+      border-radius: 8px;
       padding: 20px;
       margin: 20px 0;
     }
-    .bad-example { border-left: 4px solid var(--accent-red); padding-left: 15px; margin-bottom: 15px; }
+    .bad-example { border-left: 4px solid var(--accent-red); padding-left: 15px; margin-bottom: 16px; }
     .good-example { border-left: 4px solid var(--accent-green); padding-left: 15px; }
-    .example-title { font-weight: 700; font-size: 0.9rem; margin-bottom: 5px; }
+    .example-title { font-weight: 700; font-size: 0.92rem; margin-bottom: 6px; }
 
     .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-top: 20px; }
     .topic-card { background: var(--bg-card); border: 1px solid var(--border); padding: 20px; border-radius: 8px; }
-    .topic-card h4 { color: var(--accent-blue); margin-bottom: 8px; font-size: 1.05rem; }
-    .topic-card p { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0; line-height: 1.5; }
+    .topic-card h4 { color: var(--accent-blue); margin-bottom: 8px; font-size: 1.03rem; }
+    .topic-card p { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0; line-height: 1.65; }
+
+    .related-links-box {
+      background: rgba(30, 41, 59, 0.6);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px 24px;
+      margin-top: 24px;
+    }
+    .related-links-box ul { list-style: none; padding: 0; margin: 10px 0 0; }
+    .related-links-box li { margin-bottom: 8px; font-size: 0.92rem; }
 
     .faq-item { margin-bottom: 16px; background: var(--bg-card); padding: 20px; border-radius: 8px; border: 1px solid var(--border); }
     .faq-q { font-weight: 700; margin-bottom: 8px; color: var(--accent-blue); font-size: 1rem; }
-    .faq-a { color: #cbd5e1; font-size: 0.92rem; line-height: 1.6; }
+    .faq-a { color: #cbd5e1; font-size: 0.93rem; line-height: 1.7; }
 
     .next-step-container { margin: 50px 0 20px; }
     .next-step-card {
@@ -233,8 +250,8 @@
       box-shadow: 0 4px 20px rgba(56, 189, 248, 0.15);
     }
     .next-step-label { color: var(--accent-blue); font-size: 0.8rem; font-weight: 800; letter-spacing: 1px; margin-bottom: 8px; }
-    .next-step-title { font-size: 1.4rem; color: #f8fafc; font-weight: 800; margin-bottom: 10px; }
-    .next-step-desc { color: var(--text-muted); font-size: 0.95rem; max-width: 600px; margin: 0 auto 20px; }
+    .next-step-title { font-size: 1.35rem; color: #f8fafc; font-weight: 800; margin-bottom: 10px; }
+    .next-step-desc { color: var(--text-muted); font-size: 0.95rem; max-width: 620px; margin: 0 auto 20px; }
     .next-step-button {
       display: inline-block;
       background: var(--accent-blue);
@@ -259,7 +276,7 @@
     .footer-bottom { text-align: center; border-top: 1px solid #1e293b; padding-top: 20px; font-size: 0.8rem; }
 
     @media (max-width: 768px) {
-      h1 { font-size: 1.6rem; }
+      h1 { font-size: 1.55rem; }
       .grid-2 { grid-template-columns: 1fr; }
       .footer-grid { grid-template-columns: 1fr; gap: 24px; }
     }
@@ -271,15 +288,15 @@
   "@graph": [
     {
       "@type": "EducationalOrganization",
-      "@id": "/#organization",
+      "@id": "https://apstempath.com/#organization",
       "name": "AP STEM PATH",
       "url": "https://apstempath.com/",
       "logo": "https://apstempath.com/assets/logo.png",
-      "description": "G7〜G10学年別AP理数最難関4科目（CS A / Statistics / Calculus BC / Physics C）専門指導塾。AP Exam Score 5獲得に特化したデータ駆動型指導方針。",
+      "description": "G7〜G10学年別AP理数4科目（CS A / Statistics / Calculus BC / Physics C）専門オンライン指導。College Board採点基準に基づく手書きFRQ添削と論理定着を提供。",
       "founder": {
         "@type": "Person",
-        "name": "Founder & Lead Instructor",
-        "jobTitle": "Lead STEM Educator & AI Architect",
+        "name": "済木 明人",
+        "jobTitle": "代表講師（大阪大学大学院工学研究科修了 / 元μITRON・JVM開発者）",
         "knowsAbout": [
           "AP Calculus BC Exam Prep & Score 5 Strategy",
           "AP Computer Science A Java Programming & FRQ Scoring",
@@ -287,48 +304,73 @@
           "AP Physics C Mechanics & Electromagnetism",
           "College Board AP Scoring Rubric Optimization"
         ]
-      },
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "AP STEM Score 5 Intensive Courses",
-        "itemListElement": [
-          {
-            "@type": "Course",
-            "name": "AP Computer Science A Mastery",
-            "courseCode": "CSA-5",
-            "url": "/ap-computer-science-a/"
-          },
-          {
-            "@type": "Course",
-            "name": "AP Calculus BC Intensive",
-            "courseCode": "CALC-BC-5",
-            "url": "/ap-calculus-bc/"
-          },
-          {
-            "@type": "Course",
-            "name": "AP Statistics Mastery",
-            "courseCode": "STATS-5",
-            "url": "/ap-statistics/"
-          },
-          {
-            "@type": "Course",
-            "name": "AP Physics C Intensive",
-            "courseCode": "PHYS-C-5",
-            "url": "/ap-physics-c/"
-          }
-        ]
       }
+    },
+    {
+      "@type": "Course",
+      "name": "AP Statistics（統計学）専門対策コース",
+      "description": "2027年改定CED対応のAP Statistics専門指導。TI-84 Plus CE高速処理とIn Context英語FRQ論証の1対1添削を提供。",
+      "url": "https://apstempath.com/ap-statistics/",
+      "provider": {
+        "@id": "https://apstempath.com/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Calculus（微積分）をまだ習っていない中2（G8）でもAP Statisticsを受験・合格できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい、十分に可能です。AP Statisticsは微積分を前提としない科目であり、Algebra 1（中学代数）レベルの計算力と、問題文から実験設計や仮説の論理を読み解く力があれば着手できます。実際、当塾の受講生（ST006）はG8（中2）の初受験でAP Statistics合格（Score 3）を達成しています。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "2027年5月以降のAP Statistics試験改定では、従来の9ユニット・FRQ6問から何が変わりますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "2026-27年度（2027年5月本試験）より、カリキュラムが従来の9ユニットから5ユニットへ再編され、試験はBluebook上の完全デジタル形式（3時間）となります。Section IはMCQ 42問（90分・4択）、Section IIはFRQ 4問×各10点（90分）へ変更され、従来のQuestion 6（Investigative Task）は4問の総合記述へ発展的に統合されます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "AP Statisticsの記述式問題（FRQ）で、計算結果が正しいのに減点される主な原因は何ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "College Boardの採点基準（Rubric）では、P値や信頼区間の数値だけでなく、①調査対象と単位を含めた文脈記述（In Context）、②無作為性・10%条件・正規性/Large Counts条件の数値根拠付き確認（Conditions Check）、③電卓コマンド名（normalcdf等）に依存しない数学的定義の明記が評価されます。これらを欠くと数値が合っていても大幅な減点対象となります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "AP Statisticsの本番試験では、内蔵DesmosとTI-84 Plus CEのどちらを使うべきですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AP Statisticsは全セクションで公式許可グラフ電卓の持ち込みが可能です。正規分布・二項分布・1-PropZTest・2-SampTTest・Chi-Square Test・LinRegTTestといった統計検定専用メニューが体系的に揃っているTI-84 Plus CEを事前に身体化しておく方が、本番での入力ミスが少なく時間配分上も明確に有利です。"
+          }
+        }
+      ]
     }
   ]
 }
 </script>
+<!-- MathJax v3 (LaTeX数式レンダリングライブラリ) -->
+<script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      }
+    };
+  </script>
+<script async="" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 <!-- Google tag (gtag.js) -->
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-G474CNMCQT"></script>
 <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-
     gtag('config', 'G-G474CNMCQT');
   </script>
 </head>
@@ -375,116 +417,245 @@
 </nav>
 </div>
 </header>
+
 <div class="container">
 <header class="page-header">
-<div class="breadcrumb">SUBJECT SPECIALIZED GUIDE</div>
-<h1>AP Statistics 完全攻略法<br/>CS・データ思考を活かす「In Context」採点基準突破テクニック</h1>
-<p class="lead">なぜAP理数シークエンスにおいて統計（Statistics）が重要な柱となるのか？プログラミングや代数で培ったデータセンスを言語化し、計算だけでは太刀打ちできない記述式問題（FRQ）の採点基準（Rubric）を突破する徹底ガイド。</p>
+<div class="breadcrumb">SUBJECT SPECIALIZED GUIDE / AP STATISTICS</div>
+<h1>AP Statistics（統計学）専門対策ガイド<br/>2027改定CED対応・TI-84実践とIn Context論証</h1>
+<p class="lead">データサイエンス・AI・経済学・生命科学の共通言語となる大学初年級統計学「AP Statistics」。2027年5月本試験から適用される新5ユニットCEDと旧9ユニットの対応関係、TI-84 Plus CE の実戦活用、および College Board 採点基準（Scoring Rubric）に基づく論証作法を整理します。</p>
 </header>
-<!-- ★ 汎用化・最適化セクション 1 -->
+
 <section class="content-section">
-<h2>1. CS A（プログラミング）や代数から AP Statistics へのシナジー効果</h2>
-<p>AP Computer Science A（Java）などでプログラミングを履修した生徒は、配列処理、データ構造、条件分岐（`if-else`）を通じて、すでに高度な<strong>「データに対する直観（Data Sense）」</strong>を身につけています。</p>
-<p>AP Statisticsは、このデータセンスを実際の社会現象や実験データに応用し、<strong>「推論し、根拠を持って言語化する」</strong>科目です。</p>
+<h2>1. AP理数シークエンスにおける AP Statistics の位置づけ</h2>
+<p>AP Statistics は、微積分（Calculus）を前提としない独立した大学初年級科目であり、Algebra 1（中学代数）修了後から早期に着手できます。<a class="inline-link" href="/ap-computer-science-a/">AP Computer Science A（Java）</a> でデータ構造や条件分岐の論理を学んだ生徒が次に履修する科目として、学問的な親和性が極めて高い構成です。</p>
+<p>日本の学校教育で扱う「データの活用」が平均・中央値・箱ひげ図といった記述統計にとどまるのに対し、AP Statistics では<strong>「限られた標本（Sample）から母集団（Population）の真のパラメータを確率的に推定し、実験計画の妥当性まで含めて英語で論証する力」</strong>が問われます。</p>
+
 <div class="feature-box">
-<div class="feature-title">プログラマー的思考・論理思考がAP Statisticsで爆発的に効く理由</div>
-<p style="margin-bottom:10px; font-size:0.95rem; line-height:1.8;">
-          1. <strong>アルゴリズム的思考 ➔ 仮説検定の手順化:</strong> 検定（Hypothesis Test）の手順（仮説設定 ➔ 条件確認 ➔ 検定統計量/P-value計算 ➔ 結論）は、プログラムの処理ブロックと全く同じ構造です。<br/>
-          2. <strong>シミュレーション理解の速さ:</strong> モンテカルロ法などの確率シミュレーションの仕組みをプログラミング視点で直感的に理解できます。<br/>
-          3. <strong>CS Aのリカバリーと並行可能:</strong> 微積分などの重い数学計算を伴わないため、CS Aの再受験（Score 4/5への底上げ）と負荷なく両立できます。
-        </p>
+<div class="feature-title">早期（G8〜G9）に AP Statistics を履修する3つの合理的根拠</div>
+<p style="margin-bottom:0; font-size:0.95rem; line-height: 1.85;">
+1. <strong>仮説検定のアルゴリズム的構造：</strong> 統計的推論（State ➔ Plan ➔ Do ➔ Conclude の4段階手順）は、プログラミングにおける入力検証・処理・出力設計と本質的に同じ論理構造であり、CS A 既修者は短期間で体系を把握できます。<br/>
+2. <strong>微積分・物理 FRQ に直結する「前提条件の明記」習慣：</strong> Statistics で徹底的に訓練される Conditions Check（前提条件の確認）は、そのまま <a class="inline-link" href="/ap-calculus-bc/">AP Calculus BC</a> の定理条件明記（MVT/IVT）や <a class="inline-link" href="/ap-physics-c/">AP Physics C</a> の実験データ線形化へ直結します。<br/>
+3. <strong>CS A リカバリー枠との無理のない両立：</strong> 重い手計算の微積分を伴わないため、G7 で初挑戦した CS A のスコア底上げ（Score 4〜5）と並行して G8（中2）で受験する現実的なスケジュールが組めます。
+</p>
 </div>
 </section>
-<!-- ★ セクション 2: In Context 比較ボックス -->
+
 <section class="content-section">
-<h2>2. College Board Rubricの最大の壁：「In Context（問題文の文脈）」の攻略</h2>
-<p>AP Statisticsの記述式（FRQ）において、多くの生徒が<strong>「計算は合っているのに点数がもらえない」</strong>という罠に陥ります。</p>
-<p>College Boardの採点官（Rader）は、公式や定型文の丸暗記を厳しく排斥します。採点基準（Rubric）で「Essentially Correct (E)」を獲得するための最大のポイントが<strong>「In Context（問題の具体的文脈の明記）」</strong>と<strong>「Conditions Check（前提条件の確認）」</strong>です。</p>
-<h3>P-valueに基づく結論記述の比較例</h3>
+<h2>2. College Board 公式 Unit別出題比率と試験構成（2027年5月改定・旧9ユニット対照）</h2>
+<p>AP Statistics は <strong>2026–27年度（2027年5月本試験）より改定CEDへ移行</strong> し、従来の9ユニット構成が論理的に整理された <strong>5ユニット構成</strong> へ統合されます。市販の過去問題集や従来教材（Unit 1〜9表記）を使って学習する受験生も多いため、以下に現行（2027年〜）5ユニットの公式出題ウェイトと旧9ユニットの対応関係を対照表でまとめます。</p>
+
+<h3>College Board 公式 Unit別 出題比率表（新5ユニット ＆ 旧9ユニット対応）</h3>
+<div class="data-table-wrap">
+<table class="data-table">
+<thead>
+<tr>
+<th>新CED Unit（2027年〜）</th>
+<th>新MCQ配点比率</th>
+<th>旧CED対応（Unit 1–9）</th>
+<th>主な学習内容と重点テーマ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Unit 1:</strong> Exploring One-Variable Data &amp; Collecting Data</td>
+<td><strong>20–30%</strong></td>
+<td>旧 Unit 1 (15–23%)<br>旧 Unit 3 (12–15%)</td>
+<td>1変数データの要約（分布形状・外れ値・標準偏差・正規分布/zスコア）、無作為抽出・標本バイアス・対照実験（Random Assignment / Blocking）</td>
+</tr>
+<tr>
+<td><strong>Unit 2:</strong> Probability, Random Variables &amp; Distributions</td>
+<td><strong>15–25%</strong></td>
+<td>旧 Unit 4 (10–20%)<br>旧 Unit 5 (7–12%)</td>
+<td>条件付き確率・独立性・シミュレーション、離散確率変数・二項分布・幾何分布、標本分布と中心極限定理（Central Limit Theorem）</td>
+</tr>
+<tr>
+<td><strong>Unit 3:</strong> Inference for Categorical Data: Proportions</td>
+<td><strong>15–25%</strong></td>
+<td>旧 Unit 6 (12–15%)<br>旧 Unit 8 (2–5%)</td>
+<td>1標本・2標本比率の信頼区間とZ検定、カイ二乗検定（適合度 Goodness-of-Fit・同質性 Homogeneity・独立性 Independence）</td>
+</tr>
+<tr>
+<td><strong>Unit 4:</strong> Inference for Quantitative Data: Means</td>
+<td><strong>10–20%</strong></td>
+<td>旧 Unit 7 (10–18%)</td>
+<td>1標本・2標本平均のt信頼区間・t検定、対応のあるデータ（Matched Pairs t-test）の識別と検証</td>
+</tr>
+<tr>
+<td><strong>Unit 5:</strong> Regression Analysis</td>
+<td><strong>10–20%</strong></td>
+<td>旧 Unit 2 (5–7%)<br>旧 Unit 9 (2–5%)</td>
+<td>散布図・相関係数 $r$・最小二乗回帰直線（LSRL）・残差プロット、回帰直線の傾き $\beta$ に対する信頼区間・t検定</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="table-note">※出典：College Board AP Statistics Course and Exam Description（2026–27年度改定版および旧9ユニット対照）。</p>
+
+<h3>試験時間・FRQ構成と TI-84 Plus CE 使用ルール</h3>
+<p>本試験は合計 <strong>3時間</strong>（Bluebook 完全デジタル形式）で実施されます。2027年5月実施分からは、従来の「FRQ 6問（うち Q6 が25分の Investigative Task）」が廃止され、<strong>1問10点×4問（計40点・90分）の総合記述形式</strong> へと再編されました。なお、旧形式の過去問（Q1〜Q6）は引き続き統計的実践力（データ収集・分析・推論）を養う一次演習素材として極めて有効です。</p>
+
+<div class="data-table-wrap">
+<table class="data-table">
+<thead>
+<tr>
+<th>セクション</th>
+<th>問題数・配点</th>
+<th>制限時間</th>
+<th>TI-84 / 電卓</th>
+<th>構成と実務上の注意点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Section I：MCQ</strong></td>
+<td>42問（50%）<br>4択形式</td>
+<td>90分<br>（約2分/問）</td>
+<td><strong>全問使用可</strong></td>
+<td>共通の調査設定に基づく複数設問（Stimulus-based sets）を含む。確率分布や検定条件の正誤判定を高速処理。</td>
+</tr>
+<tr>
+<td><strong>Section II：FRQ 1–4</strong></td>
+<td>4問（50%）<br>各10点＝40点</td>
+<td>90分<br>（約22分/問）</td>
+<td><strong>全問使用可</strong></td>
+<td>Q1（疑問設定・データ収集）、Q2（データ分析・解釈）、Q3（推測統計：信頼区間/仮説検定）、Q4（複数単元横断の総合記述）。旧Q6（Investigative Task）の思考要素を4問へ分散統合。</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="table-note">※TI-84 Plus CE の <code>STAT ➔ TESTS</code>・<code>DISTR</code> メニューは本番で非常に強力ですが、答案に <code>normalcdf(1.5, 99)</code> 等のコマンド名だけを書く「Calculator Speak」は採点対象外となるため、必ず数学記号・分布名・パラメータを明記します。</p>
+</section>
+
+<section class="content-section">
+<h2>3. College Board Rubric（採点基準）の減点ポイント：減点答案 vs 満点答案の具体対比</h2>
+<p>AP Statistics の FRQ 採点において、College Board の採点官（Reader）は「正しいP値を電卓で出せたか」よりも、<strong>「統計的根拠と文脈（In Context）が論理的に結びついているか」</strong>を厳格に審査します。次の2パターンが、最も失点の多い典型例です。</p>
+
+<h3>対比①：P-value に基づく仮説検定の結論記述（In Context の有無）</h3>
 <div class="compare-box">
 <div class="bad-example">
-<div class="example-title" style="color:var(--accent-red);">❌ 減点される回答（Partially Correct: P）</div>
-<p style="font-size:0.9rem; margin:0; color:#94a3b8; line-height:1.6;">
-            "Since the P-value (0.023) is less than alpha (0.05), we reject H0. There is sufficient evidence that the mean is different."<br/>
-<span style="color:var(--accent-red); font-size:0.8rem;">※ 理由：公式通りの定型文であり、「何の平均（mean）か」という文脈（In Context）が一切書かれていないため減点。</span>
+<div class="example-title" style="color:var(--accent-red);">✕ 減点される答案例（文脈欠落・定型文の丸暗記）</div>
+<p style="font-size:0.9rem; margin:0; color:#94a3b8; line-height:1.65;">
+"Since the P-value (0.023) is less than $\alpha = 0.05$, we reject $H_0$. Therefore, we prove that the mean is lower."<br/>
+<span style="color:var(--accent-red); font-size:0.82rem;">※減点理由：①「何の平均（mean）か」という問題文の文脈（In Context）が欠落している。②統計的検定では「prove（証明する）」という断定表現は誤り（正しくは convincing statistical evidence）。</span>
 </p>
 </div>
 <div class="good-example">
-<div class="example-title" style="color:var(--accent-green);">⭕️ 満点（E）を獲得するRubric適合回答</div>
-<p style="font-size:0.9rem; margin:0; color:#e2e8f0; line-height:1.6;">
-            "Since the P-value (0.023) is less than alpha (0.05), we reject the null hypothesis. There is convincing statistical evidence that <strong>the mean response time of the new emergency service in City A is significantly shorter than the current average of 12 minutes</strong>."<br/>
-<span style="color:var(--accent-green); font-size:0.8rem;">※ 理由：P-valueの比較、帰無仮説の棄却、および具体的な調査対象と数値を含めた文脈が完璧に記述されている。</span>
+<div class="example-title" style="color:var(--accent-green);">◯ 満点（Score 5基準）を満たす答案例</div>
+<p style="font-size:0.9rem; margin:0; color:#e2e8f0; line-height:1.65;">
+"Because the $p$-value ($0.023$) is less than the significance level $\alpha = 0.05$, we reject the null hypothesis $H_0$. There is <strong>convincing statistical evidence that the true mean response time of the new emergency dispatch system in City A is less than 12 minutes</strong>."<br/>
+<span style="color:var(--accent-green); font-size:0.82rem;">※満点理由：P値と有意水準の明示比較、帰無仮説の棄却判断、および母集団パラメータ・対象・単位を含む具体的な文脈記述がすべて揃っている。</span>
+</p>
+</div>
+</div>
+
+<h3>対比②：推測統計の前提条件チェック（Conditions Check）と数値根拠</h3>
+<div class="compare-box">
+<div class="bad-example">
+<div class="example-title" style="color:var(--accent-red);">✕ 減点される答案例（条件名のみの列挙・数値検証なし）</div>
+<p style="font-size:0.9rem; margin:0; color:#94a3b8; line-height:1.65;">
+"Random: Yes. Independent: Yes. Normal: Yes ($n$ is large). <code>1-PropZTest</code> gives $z = 2.14, p = 0.016$."<br/>
+<span style="color:var(--accent-red); font-size:0.82rem;">※減点理由：①10%条件やLarge Counts条件を具体的な数値で検証していない。②比率検定で $n \ge 30$（平均のCLT基準）と混同している。③電卓コマンド名（Calculator Speak）で検定手順を代用している。</span>
+</p>
+</div>
+<div class="good-example">
+<div class="example-title" style="color:var(--accent-green);">◯ 満点（Score 5基準）を満たす答案例</div>
+<p style="font-size:0.9rem; margin:0; color:#e2e8f0; line-height:1.75;">
+1. <strong>Random：</strong> 問題文より $n = 200$ 人は市の有権者から無作為抽出（SRS）されている。<br/>
+2. <strong>10% Condition（独立性）：</strong> $n = 200 &lt; 0.10 N$（市の全有権者数は2,000人以上と合理的に仮定）。<br/>
+3. <strong>Large Counts（正規近似）：</strong> $n p_0 = 200(0.40) = 80 \ge 10$ かつ $n(1 - p_0) = 200(0.60) = 120 \ge 10$ を満たす。<br/>
+4. <strong>検定名と統計量：</strong> One-sample $z$-test for a population proportion $p$ を実施し、$z = 2.14,\ p\text{-value} = 0.016$。
 </p>
 </div>
 </div>
 </section>
-<!-- ★ セクション 3: Unit 1-9 Grid -->
+
 <section class="content-section">
-<h2>3. 習得する核心4領域（College Board Unit 1-9）</h2>
-<p>当塾では、複雑な計算はグラフ電卓（TI-84等）に効率的に任せ、生徒の思考リソースを「条件の吟味」と「文脈の言語化」に集中させます。</p>
+<h2>4. 重点4分野の整理と関連リファレンス</h2>
+<p>AP Statistics では、電卓で数値処理できる領域と、人間が厳密に判断・記述すべき領域を明確に分けて訓練します。当塾では手書きFRQの1対1添削を通じて、以下の4分野を体系的に定着させます。</p>
 <div class="grid-2">
 <div class="topic-card">
-<h4>Unit 1 - 3: データ収集と実験計画</h4>
-<p>1変数・2変数データの要約。Sampling Bias（標本バイアス）の回避と、Confounding Variable（交錯要因）を制御する実験デザイン（Randomized Block Design）。</p>
+<h4>実験計画と因果推論の境界</h4>
+<p>観察研究（Observational Study）と実験（Experiment）の区別、交絡変数（Confounding Variable）の特定、無作為抽出（一般化可能）と無作為割付（因果推論可能）の使い分けを徹底します。</p>
 </div>
 <div class="topic-card">
-<h4>Unit 4 - 5: 確率・確率分布・サンプリング分布</h4>
-<p>二項分布、正規分布、そして推論の基盤となる中心極限定理（Central Limit Theorem）。サンプリング分布の平均と標準偏差の挙動把握。</p>
+<h4>確率モデルとサンプリング分布</h4>
+<p>二項分布（Binomial）と幾何分布（Geometric）の適用条件（BINS）の識別、期待値・標準偏差の線形結合、および中心極限定理（CLT）による標本平均・標本比率の分布挙動を整理します。</p>
 </div>
 <div class="topic-card">
-<h4>Unit 6 - 7: 割合と平均の推論（Inference）</h4>
-<p>1-sample / 2-sample z-test, t-test および信頼区間（Confidence Interval）。前提条件（Randomness, 10% Condition, Large Counts / Normal Condition）の鉄壁な明記。</p>
+<h4>カイ二乗検定 3類型の完全識別</h4>
+<p>FRQで頻出する Goodness-of-Fit（適合度）・Homogeneity（同質性）・Independence（独立性）の設計差（1標本か複数標本か）と自由度 $df$・期待度数の検証手順を明確化します。</p>
 </div>
 <div class="topic-card">
-<h4>Unit 8 - 9: カイ二乗検定・回帰分析の推論</h4>
-<p>Chi-square Goodness-of-Fit / Independence テスト、および単回帰分析（Linear Regression）の傾き $\beta$ に対する仮説検定。</p>
+<h4>回帰分析の傾き推論と残差診断</h4>
+<p>傾き・切片・$r^2$・残差標準誤差 $s$ の文脈解釈（In Context）を定着させ、LINER条件（Linear, Independent, Normal, Equal SD, Random）に基づく傾き $\beta$ の検定まで仕上げます。</p>
 </div>
+</div>
+
+<div class="related-links-box">
+<div class="feature-title" style="color:var(--accent-blue); margin-bottom:6px;">関連する英語FRQ技術リファレンス ＆ 基礎ガイド</div>
+<ul>
+<li>英語FRQ技術解説：<a class="inline-link" href="/guides/ap-statistics-chi-square-goodness-of-fit-vs-homogeneity-independence-georgia-tech/">Chi-Square Homogeneity vs. Independence &amp; Goodness-of-Fit Guide (EN)</a></li>
+<li>英語FRQ技術解説：<a class="inline-link" href="/guides/ap-statistics-two-sample-t-test-vs-matched-pairs-mit/">Two-Sample t-Test vs. Matched Pairs Inference Guide (EN)</a></li>
+<li>英語FRQ技術解説：<a class="inline-link" href="/guides/ap-statistics-binomial-vs-geometric-probability-models-mit/">Binomial vs. Geometric Probability Models Guide (EN)</a></li>
+<li>小中学生向け統計基盤（STEMPrepath）：<a class="inline-link" href="https://stemprepath.com/guides/elementary-statistics-inferential-ti84/" target="_blank" rel="noopener">小学生からの統計教育・推測統計入門（正規分布・P値・TI-84） ↗</a></li>
+<li>グラフ電卓の教育的根拠（STEMPrepath）：<a class="inline-link" href="https://stemprepath.com/guides/why-us-stem-embraces-calculators/" target="_blank" rel="noopener">米国AP・SATでTI-84グラフ電卓が公式許可される理由 ↗</a></li>
+</ul>
 </div>
 </section>
-<!-- ★ 汎用化・最適化セクション 4: 受講生A君の事例 -->
+
 <section class="content-section">
-<h2>4. 受講生のプログレス：「Score 3➔4/5」を確実に引き揚げる戦略</h2>
-<p>AP Statisticsの受験において、一発でScore 5を取るプレッシャーを感じる必要はありません。当塾の「リカバリー組み込み型ロードマップ」では、初回受験そのものがその後のポートフォリオ形成において大きなアドバンテージとなります。</p>
+<h2>5. 受講生の実証データとリカバリー設計</h2>
+<p>AP Statistics は、早期（G8〜G9）に初受験して大学単位認定水準（Score 3以上）を確保し、必要に応じて翌年に Score 5 へ引き上げる「リカバリー組み込み型ロードマップ」に最も適した科目の一つです。</p>
 <div class="feature-box" style="border-left: 4px solid var(--accent-purple);">
-<div class="feature-title" style="color:var(--accent-purple);">受講生A君のリアルプログレス（G8：Stats &amp; CS A）</div>
-<p style="margin-bottom:0; font-size:0.95rem; line-height:1.8;">
-          ・<strong>G8（中2・5月）:</strong> AP Statistics 初受験 ➔ <strong>Score 3 獲得</strong>（College Boardの大学単位認定ラインを完全クリア）<br/>
-          ・<strong>G8（中2・5月同時）:</strong> G7で受験した AP CS A を再受験 ➔ <strong>Score 4 獲得</strong>（前年のScore 3から着実にステップアップ）<br/>
-<span style="color:var(--accent-blue); font-weight:700;">➔ G8で複数科目のAP試験を経験し、College Boardの公式認定を2つ保持した状態で、G9でのCalculus BC（最難関数学）へ余裕を持って接続しています。</span>
+<div class="feature-title" style="color:var(--accent-purple);">受講生の実測プログレス（ST006：G8 統計＆CS A 同時受験事例）</div>
+<p style="margin-bottom:0; font-size:0.95rem; line-height:1.85;">
+・<strong>G7（中1・5月）：</strong> AP Computer Science A 初受験で <strong>Score 3 獲得</strong>。<br/>
+・<strong>G8（中2・5月）：</strong> AP Statistics 初挑戦で <strong>Score 3 一発合格</strong> を達成すると同時に、AP CS A 再受験で <strong>Score 4 へスコアアップ</strong>。<br/>
+<span style="color:var(--accent-blue); font-weight:700;">➔ 詳細なスコア推移は <a class="inline-link" href="/results/">AP受験実績＆スコア推移データ</a>、志望校別の単位認定試算は <a class="inline-link" href="/calculator/">AP単位認定シミュレーター</a> にてご覧いただけます。</span>
 </p>
 </div>
 </section>
-<!-- ★ 汎用化・最適化セクション 5: FAQ -->
+
 <section class="content-section">
-<h2>5. AP Statisticsに関するQ&amp;A</h2>
+<h2>6. AP Statistics に関するよくある質問（Q&amp;A）</h2>
 <div class="faq-item">
-<div class="faq-q">Q. Calculus（微積分）をまだ習っていない中2（G8）でもAP Statisticsは理解できますか？</div>
-<div class="faq-a">完全に理解可能です。AP Statisticsは微積分を必要とせず、代数（Algebra 1）レベルの基本計算と、文章から論理を読み解く読解・記述力が中心となります。特にプログラミング（CS A等）を履修しデータや条件分岐の論理に慣れている生徒にとって、非常にスムーズに高得点が狙える科目です。</div>
+<div class="faq-q">Q. Calculus（微積分）をまだ習っていない中2（G8）でもAP Statisticsを受験・合格できますか？</div>
+<div class="faq-a">はい、十分に可能です。AP Statisticsは微積分を前提としない科目であり、Algebra 1（中学代数）レベルの計算力と、問題文から実験設計や仮説の論理を読み解く力があれば着手できます。実際、当塾の受講生（ST006）はG8（中2）の初受験でAP Statistics合格（Score 3）を達成しています。</div>
 </div>
 <div class="faq-item">
-<div class="faq-q">Q. AP Statisticsの記述式問題（FRQ）で計算結果が合っているのに減点されるのはなぜですか？</div>
-<div class="faq-a">College Boardの採点基準（Rubric）では、単にP-valueの数値や結論を丸暗記の定型句で書くだけでは「Partially Correct (P)」と判定され減点されます。前提条件（Conditions Check）の確認漏れや、結論を『問題文の文脈（In Context）』に即して具体的に記述していないことが最大の減点原因です。</div>
+<div class="faq-q">Q. 2027年5月以降のAP Statistics試験改定では、従来の9ユニット・FRQ6問から何が変わりますか？</div>
+<div class="faq-a">2026–27年度（2027年5月本試験）より、カリキュラムが従来の9ユニットから5ユニットへ再編され、試験はBluebook上の完全デジタル形式（3時間）となります。Section IはMCQ 42問（90分・4択）、Section IIはFRQ 4問×各10点（90分）へ変更され、従来のQuestion 6（Investigative Task）は4問の総合記述へ発展的に統合されます。</div>
+</div>
+<div class="faq-item">
+<div class="faq-q">Q. AP Statisticsの記述式問題（FRQ）で、計算結果が正しいのに減点される主な原因は何ですか？</div>
+<div class="faq-a">College Boardの採点基準（Rubric）では、P値や信頼区間の数値だけでなく、①調査対象と単位を含めた文脈記述（In Context）、②無作為性・10%条件・正規性/Large Counts条件の数値根拠付き確認（Conditions Check）、③電卓コマンド名（<code>normalcdf</code> 等）に依存しない数学的定義の明記が評価されます。これらを欠くと数値が合っていても大幅な減点対象となります。</div>
+</div>
+<div class="faq-item">
+<div class="faq-q">Q. AP Statisticsの本番試験では、内蔵DesmosとTI-84 Plus CEのどちらを使うべきですか？</div>
+<div class="faq-a">AP Statisticsは全セクションで公式許可グラフ電卓の持ち込みが可能です。正規分布・二項分布・<code>1-PropZTest</code>・<code>2-SampTTest</code>・<code>Chi-Square Test</code>・<code>LinRegTTest</code> といった統計検定専用メニューが体系的に揃っている TI-84 Plus CE を事前に身体化しておく方が、本番での入力ミスが少なく時間配分上も明確に有利です。</div>
 </div>
 </section>
 </div>
+
 <!-- 次ステップ導線（AP Calculus BCへ） -->
 <div class="container">
 <div class="next-step-container">
 <div class="next-step-card">
 <div class="next-step-label">NEXT ROADMAP STEP</div>
 <h3 class="next-step-title">AP Calculus BC 専科ページへ進む ➔</h3>
-<p class="next-step-desc">ABをスキップして直接BCを狙う。Taylor PolynomialsやMVT/IVTのRubric条件明記を完備する最高峰の数学ステップ。</p>
-<a class="next-step-button" href="/ap-calculus-bc/">AP Calculus BC の攻略法を見る</a>
+<p class="next-step-desc">Statistics で鍛えた前提条件チェックと論証作法を基盤に、Calculus BC の極限・級数・微分方程式へ進みます。</p>
+<a class="next-step-button" href="/ap-calculus-bc/">AP Calculus BC の専門対策を見る</a>
 </div>
 </div>
 </div>
+
 <!-- 全ページ共通 Footer -->
 <footer class="site-footer">
 <div class="container">
 <div class="footer-grid">
 <div class="footer-brand">
 <div class="footer-logo"><span class="logo-accent">AP</span> STEM PATH</div>
-<p class="footer-desc">戦略的AP受験。リカバリー設計と専門指導でG11までに理数最難関4科目のScore 5完全制覇を目指します。</p>
+<p class="footer-desc">戦略的AP受験。リカバリー設計と専門指導でG11までに理数4科目のScore 5獲得を目指します。</p>
 </div>
 <div class="footer-col">
 <div class="footer-heading">ロードマップ &amp; 概要</div>
@@ -506,14 +677,14 @@
 <li><a href="/ap-statistics/">AP Statistics (統計)</a></li>
 <li><a href="/ap-calculus-bc/">AP Calculus BC (微積分)</a></li>
 <li><a href="/ap-physics-c/">AP Physics C (物理)</a></li>
-              <li><a href="/guides/">専門コラム</a></li>
-          <li><a href="/calculator/">AP単位認定シミュレーター</a></li>
-            <li><a href="/scholarship-simulator/">奨学金＆自己負担シミュレーター</a></li>
-          </ul>
+<li><a href="/guides/">専門コラム</a></li>
+<li><a href="/calculator/">AP単位認定シミュレーター</a></li>
+<li><a href="/scholarship-simulator/">奨学金＆自己負担シミュレーター</a></li>
+</ul>
 </div>
 </div>
 <div class="footer-bottom">
-<p>© 2026 AP STEM PATH  All rights reserved.</p>
+<p>© 2026 AP STEM PATH All rights reserved.</p>
 </div>
 </div>
 </footer>
