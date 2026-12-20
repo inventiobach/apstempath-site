@@ -693,7 +693,7 @@ def render_guide_detail_html(guide):
 
 EN_TOPIC_HUBS = [
     {
-        "slug": "ap-statistics-chi-square-goodness-of-fit-vs-homogeneity-independence-mit",
+        "slug": "ap-statistics-chi-square-goodness-of-fit-vs-homogeneity-independence-georgia-tech",
         "subject": "AP Statistics",
         "title": "Chi-Square Homogeneity vs Independence & Goodness-of-Fit (Score 5 Guide)",
         "summary": "Side-by-side comparison of Chi-Square Tests (Goodness-of-Fit, Homogeneity, Independence), sampling design, FRQ rubric conditions, and Top 7 US STEM university credit policies."
@@ -729,7 +729,7 @@ EN_TOPIC_HUBS = [
         "summary": "Vector velocity/acceleration, polar intersection bounds, arc length formulas, and Top 7 US STEM university multivariable placement."
     },
     {
-        "slug": "ap-computer-science-a-arraylist-dynamic-memory-frq-strategy-mit",
+        "slug": "ap-computer-science-a-arraylist-dynamic-memory-frq-strategy-harvard",
         "subject": "AP Computer Science A",
         "title": "ArrayList Traversals, Mutation Pitfalls & 2D Matrix Algorithms",
         "summary": "Avoiding index-shifting bugs during removal, row-major vs column-major 2D array FRQs, and Top 7 US STEM CS credit policies."
@@ -747,13 +747,13 @@ EN_TOPIC_HUBS = [
         "summary": "Tracing recursive calls, Merge Sort / Binary Search complexity, and Top 7 US STEM university intro CS exemptions."
     },
     {
-        "slug": "ap-physics-c-mech-rotational-dynamics-torque-moment-of-inertia-mit",
+        "slug": "ap-physics-c-mech-rotational-dynamics-torque-moment-of-inertia-harvard",
         "subject": "AP Physics C: Mechanics",
-        "title": "Rotational Dynamics, Torque & Variable Inertia Integrals",
+        "title": "Rotational Motion, Torque & Moment of Inertia Integrals (Score 5 Guide)",
         "summary": "Parallel-axis theorem, continuous mass moment-of-inertia integrals, rolling without slipping, and Top 7 US STEM physics waivers."
     },
     {
-        "slug": "ap-physics-c-mech-simple-harmonic-motion-differential-equations-mit",
+        "slug": "ap-physics-c-mech-simple-harmonic-motion-differential-equations-georgia-tech",
         "subject": "AP Physics C: Mechanics",
         "title": "Simple Harmonic Motion & Calculus-Driven Oscillations",
         "summary": "Second-order differential equations for physical pendulums and springs, small-angle proofs, and Top 7 US STEM credit table."

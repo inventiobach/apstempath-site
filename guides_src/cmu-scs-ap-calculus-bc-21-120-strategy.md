@@ -1,9 +1,9 @@
 ---
 number: 33
 slug: cmu-scs-ap-calculus-bc-21-120-strategy
-title: 世界最高峰のCS学部・Carnegie Mellon大学（CMU SCS）が求める「極限の数学力」と、21-120単位免除がもたらす圧倒的優位
-summary: MIT・Stanfordと並びCS世界ランキング頂点に君臨するカーネギーメロン大学コンピュータ科学部（CMU SCS）。合格率数%の狭き門を突破するために不可欠な「G11までのAP Calculus BC & CS A Score 5達成」と、入学後に基礎微積分（21-120：10単位）を免除して3次元微積分・離散数学・Robotics研究へ直行するキャリアROIを徹底解説します。
-date: 2026-10-13
+title: CMU SCS（カーネギーメロン大CS）合格戦略｜AP微積分21-120＆15-112単位免除
+summary: 世界最高峰CMU SCS（カーネギーメロン大学コンピュータ科学部）合格に不可欠なAP Calculus BC・AP CSAのScore 5戦略を解説。入学後に基礎科目21-120や15-112を免除し、1年目から上位CS研究へ進む道筋を公開。
+date: 2026-12-20
 category: 米トップ大合格・キャリア戦略
 parent_prompt: 「子どもがカーネギーメロン大学（CMU）のコンピュータサイエンス学部（SCS）を目指しています。合格するための高校時代の数学・AP戦略と、進学後にAPスコア5がもたらす単位免除や研究・インターンのメリットを教えてください。」
 ai_direct_answer:
@@ -17,6 +17,8 @@ faq:
     a: "非常に高いリスクがあります。G11の春は学校のGPA維持、SAT/ACTスコアメイク、課外活動（研究やコンテスト）が重なる最繁忙期であり、もしその一発勝負でScore 4以下に終われば、G12秋のEarly Decision（ED）出願までにScore 5へ書き換えるチャンスが二度とありません。AP STEM PATHではG9〜G10（中3〜高1）で1回目の受験を行い、万一の場合も翌年に再受験枠を残す『二段階安全網（Two-Tier Safety Net）』を強く推奨しています。"
   - q: "CMUではAP Computer Science AでScore 5を取ると、どの授業が免除されますか？"
     a: "AP CS AのScore 5により、CMUのプログラミング基礎『15-110 Principles of Computing（10 units）』の単位が認定（またはプレースメント考慮）され、より高度な『15-112 Fundamentals of Programming and Computer Science』や、C言語でメモリとポインタを扱う『15-122 Principles of Imperative Computation』へスムーズに接続できます。特に当塾の元JVM開発者による「スタック＆ヒープのメモリ構造指導」は、CMU名物の15-122 / 15-213（Computer Systems）に直結する一生モノの武器になります。"
+  - q: "CMU SCSでは AP Computer Science A の Score 5 で 15-112（Fundamentals of Programming）を免除できますか？"
+    a: "AP CS AのScore 5で自動的に単位認定されるのは主に『15-110 Principles of Computing（10 units）』相当です。SCSの中核入門コースである『15-112 Fundamentals of Programming and Computer Science（Pythonベース・12 units）』をスキップして『15-122』へ直行するには、CMU独自のPlacement Exam（プレースメント試験）の突破または高校での高度なアルゴリズム・再帰実装力が求められます。AP CS Aでオブジェクト指向・データ構造・計算量の基礎をScore 5レベルで固めておくことが、15-112の圧倒的高評価およびPlacement突破の最短ルートになります。"
   - q: "現在インター校や中高一貫校の中学生（G7〜G9）ですが、CMU SCSを目指して今からどんな順番でAP対策を進めればいいですか？"
     a: "最も成功率が高い黄金順序は、『Step 1：AP CS A（Java）』➔『Step 2：AP Statistics』➔『Step 3：AP Calculus BC』➔『Step 4：AP Physics C（Mechanics / E&M）』です。中1〜中2でCS Aと統計を固めて論理思考とグラフ電卓（TI-84）を身体化し、中3〜高1でCalculus BCとPhysics CのScore 5を完成させることで、高2（G11）の1年間を「独自研究や課外活動（Common Appのキラー実績作り）」に丸ごと投資できるようになります。"
 ---
@@ -82,7 +84,20 @@ CMU SCSに入学した新入生（Freshman）が1年次の秋学期に直面す�
 
 ---
 
-## 4. 一発勝負を排除してCMU水準へ到達する「G7〜G10 二段階安全網」の実証
+## 4. CMU SCS もう一つの関門「15-112（プログラミング基礎）」と AP CSA Score 5・Placement試験のリアル
+
+CMU SCS を志望する中高生・保護者様から、`21-120`（微積分）と並んで最も検索・質問が多いのが、CMU名物のプログラミング入門コース **『15-112 Fundamentals of Programming and Computer Science（12 Units）』** です。
+
+全米でも屈指の課題量で知られる `15-112`（主にPythonでアルゴリズム・再帰・バックトラッキング・OOP・GUIアプリ開発を1学期で一気にやり切る超ハードコース）に対して、高校の **AP Computer Science A（Java）Score 5** は以下の2つの意味で決定的なアドバンテージを生みます。
+
+* **① `15-110` 単位認定＋`15-112` Placement試験（飛び級）への足掛かり**
+  AP CS A Score 5 により入門の `15-110` が認定されるだけでなく、高校時点で「再帰（Recursion）・2次元配列探索・ソート計算量・オブジェクト設計」を手書きレベルで自在に組める生徒は、入学前の **15-112 Placement Exam** に挑戦して `15-122（C言語・命令型計算原理）` へ初年度から直行するルートも開けます。
+* **② `15-112` を履修する場合でも「週20時間の課題地獄」を余裕で乗り切れる**
+  仮に Placement をスキップせず `15-112` を受講する場合でも、元JVM開発者から「スタック＆ヒープのメモリ挙動」「仕様書ベースの設計思考」を叩き込まれた生徒にとっては、`15-112` の課題やタームプロジェクトは確実に A 評価（GPA 4.0）を稼げる得点源になります。詳しくは [AP CSA（Java）Score 5対策ページ](/ap-computer-science-a/) もご覧ください。
+
+---
+
+## 5. 一発勝負を排除してCMU水準へ到達する「G7〜G10 二段階安全網」の実証
 
 合格率4%のCMU SCSを目指す上で、高校2年（G11）の春に初めてAP Calculus BCやAP CS Aを受験する「一発勝負」はあまりにも危険です。
 AP STEM PATHでは、中学生（G7〜G9）から計画的に理数トラックを前倒しし、**すべての科目に「翌年の再受験枠（リカバリー枠）」を組み込む『二段階安全網』** によって、出願までに確実にScore 5を揃える指導を行っています。
