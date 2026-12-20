@@ -193,17 +193,37 @@
       }
     }
 
-    /* Hero Section (フルブリード背景構成) */
+    /* Hero Section (フルブリード背景・下部コピー構成) */
     .hero-section {
       position: relative;
       overflow: hidden;
       width: 100%;
-      min-height: 500px;
+      min-height: 540px;
+      min-height: clamp(520px, min(52vw, calc(100vh - 64px)), 760px);
+      min-height: clamp(520px, min(52vw, calc(100svh - 64px)), 760px);
       display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
       align-items: center;
-      padding: 80px 0 72px;
+      padding: 0 0 42px;
       text-align: center;
       border-bottom: 1px solid var(--border);
+    }
+    .hero-section::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 36%;
+      z-index: 1;
+      pointer-events: none;
+      background: linear-gradient(
+        to top,
+        rgba(15, 23, 42, 0.82) 0%,
+        rgba(15, 23, 42, 0.34) 55%,
+        rgba(15, 23, 42, 0) 100%
+      );
     }
     .hero-bg {
       position: absolute;
@@ -218,69 +238,73 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: center 45%;
-    }
-    .hero-scrim {
-      position: absolute;
-      inset: 0;
-      z-index: 1;
-      pointer-events: none;
-      background: linear-gradient(
-        180deg,
-        rgba(8, 14, 30, 0.72) 0%,
-        rgba(8, 14, 30, 0.56) 45%,
-        rgba(8, 14, 30, 0.80) 84%,
-        rgba(15, 23, 42, 0.98) 100%
-      );
+      object-position: center top;
     }
     .hero-container {
       position: relative;
       z-index: 2;
-      max-width: 980px;
+      max-width: 960px;
       width: 100%;
       margin: 0 auto;
       padding: 0 24px;
     }
     .hero-tag {
       display: inline-block;
-      background: rgba(15, 23, 42, 0.72);
-      backdrop-filter: blur(6px);
+      background: rgba(15, 23, 42, 0.56);
+      backdrop-filter: blur(4px);
       color: var(--accent-blue);
-      font-size: 0.84rem;
-      font-weight: 800;
-      padding: 5px 16px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      padding: 4px 14px;
       border-radius: 20px;
-      margin-bottom: 16px;
-      border: 1px solid rgba(56, 189, 248, 0.42);
+      margin-bottom: 10px;
+      border: 1px solid rgba(56, 189, 248, 0.45);
     }
     .hero-title {
-      font-size: clamp(1.65rem, 3.2vw, 2.5rem);
-      line-height: 1.35;
-      font-weight: 800;
-      margin-bottom: 20px;
+      font-size: clamp(1.22rem, 2.05vw, 1.82rem);
+      line-height: 1.4;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin-bottom: 10px;
       color: #f8fafc;
-      text-shadow: 0 2px 18px rgba(0, 0, 0, 0.78);
+      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.9);
     }
     .hero-desc {
-      font-size: 1.04rem;
-      color: #e2e8f0;
-      max-width: 760px;
-      margin: 0 auto 30px;
-      line-height: 1.8;
-      text-shadow: 0 1px 12px rgba(0, 0, 0, 0.85);
+      font-size: clamp(0.85rem, 1.12vw, 0.96rem);
+      color: rgba(241, 245, 249, 0.92);
+      max-width: 720px;
+      margin: 0 auto 20px;
+      line-height: 1.65;
+      text-shadow: 0 1px 10px rgba(0, 0, 0, 0.92);
     }
-    .hero-cta-group { display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; }
+    .hero-cta-group { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .hero-section .btn-primary,
     .hero-section .btn-secondary {
-      background: rgba(15, 23, 42, 0.76);
+      padding: 10px 22px;
+      font-size: 0.88rem;
+    }
+    .hero-section .btn-secondary {
+      background: rgba(15, 23, 42, 0.62);
       backdrop-filter: blur(6px);
-      border-color: rgba(148, 163, 184, 0.45);
+      border-color: rgba(203, 213, 225, 0.38);
+      color: #f8fafc;
     }
     @media (max-width: 768px) {
       .hero-section {
-        min-height: 430px;
-        padding: 56px 0 48px;
+        min-height: 500px;
+        padding: 0 0 28px;
       }
-      .hero-desc { font-size: 0.95rem; }
+      .hero-section::after {
+        height: 46%;
+      }
+      .hero-title { font-size: 1.22rem; }
+      .hero-desc { font-size: 0.85rem; margin-bottom: 16px; }
+      .hero-section .btn-primary,
+      .hero-section .btn-secondary {
+        padding: 9px 18px;
+        font-size: 0.84rem;
+      }
     }
     .btn-primary {
       background: var(--accent-blue);
@@ -675,23 +699,19 @@
 </nav>
 </div>
 </header>
-<!-- Hero Section (フルブリード背景構成) -->
+<!-- Hero Section (フルブリード背景・下部コピー構成) -->
 <section class="hero-section">
 <picture class="hero-bg" aria-hidden="true">
 <source type="image/webp" srcset="/assets/images/hero-constellation-800.webp 800w, /assets/images/hero-constellation-1400.webp 1400w" sizes="100vw"/>
 <img src="/assets/images/hero-constellation-1200.jpg" width="1400" height="788" loading="eager" decoding="async" fetchpriority="high" alt="夜空に輝く4つの数理記号の星座と世界のトップ大学を望む中高生のメインビジュアル"/>
 </picture>
-<div class="hero-scrim" aria-hidden="true"></div>
 <div class="hero-container">
-<span class="hero-tag">MIT, Stanford &amp; Ivy Plus Candidate Program</span>
-<h1 class="hero-title">G7〜G10から始める、AP理数4科目<br/><span style="color:var(--accent-blue);">「Score 5」</span>達成ロードマップ</h1>
-<p class="hero-desc">
-        AP Computer Science A ➔ Statistics ➔ Calculus BC ➔ Physics C<br/>
-        G7スタートの標準プランはもちろん、G8・G9（コースX/Y/Z）・G10途中参入からでも計画的に対応可能。科目間の依存関係に基づく履修順と再受験リカバリー設計で、G11出願までに強固な理数ポートフォリオを完成させます。
-      </p>
+<span class="hero-tag">G7–G11 AP STEM Portfolio</span>
+<h1 class="hero-title">米国トップ理系大学への、AP STEM「Score 5」ロードマップ。</h1>
+<p class="hero-desc">CS A・Statistics・Calculus BC・Physics C。4科目を体系的に揃える履修設計。</p>
 <div class="hero-cta-group">
-<a class="btn-primary" href="/ap-simulator/">10秒 ロードマップ診断を試す ➔</a>
-<a class="btn-secondary" href="/g7-roadmap/">全学年別ロードマップを見る</a>
+<a class="btn-primary" href="/g7-roadmap/">学年別ロードマップを見る</a>
+<a class="btn-secondary" href="/ap-simulator/">AP進度シミュレーター</a>
 </div>
 </div>
 </section>
